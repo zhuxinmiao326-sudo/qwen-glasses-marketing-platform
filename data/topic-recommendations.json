@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "updatedAt": "2026-12-01T17:07:28Z",
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-02T22:29:44Z",
   "sources": [
     {
       "name": "头条热榜",
@@ -17,76 +17,78 @@
   ],
   "a_ride_hot_topics": [
     {
-      "topic_name": "“中餐”申遗成功 带你解码中式生活",
+      "topic_name": "DeepSeek交出国产芯片最需要的命脉",
       "platform": "头条热榜",
-      "heat_score": 96.6,
-      "relevance_score": 18,
-      "safety_score": 98,
-      "timeliness_score": 94.5,
-      "creativity_score": 90,
-      "ride_score": 80.4,
-      "create_score": 67.6,
+      "heat_score": 100.0,
+      "relevance_score": 33,
+      "safety_score": 95,
+      "timeliness_score": 94.8,
+      "creativity_score": 70,
+      "ride_score": 83.1,
+      "create_score": 67.8,
       "priority": "A",
-      "priority_reason": "【生活/社会】品牌相关度较好，适合借势跟进（综合分80.4）",
-      "explode_time": "2026-12-01 20:07",
+      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分83.1）",
+      "explode_time": "2026-12-03 03:29",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "对生活温度与社会话题的共鸣",
-      "product_hook": "AI眼镜多模态能力",
+      "core_emotion": "对新技术的好奇与讨论热情",
+      "product_hook": "实时翻译",
       "entry_angles": [
-        "热点POV：用第一视角走进「“中餐”申遗成功 带你解码中式生活」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「“中餐”申遗成功 带你解码中式生活」相关的小任务"
+        "翻译场景：用眼镜看懂「DeepSeek交出国产芯片最需要的命脉」里的外语/外地方言",
+        "热点POV：用第一视角走进「DeepSeek交出国产芯片最需要的命脉」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「DeepSeek交出国产芯片最需要的命脉」相关的小任务"
       ],
       "target_audience": {
-        "core": "生活方式爱好者",
-        "diffusion": "年轻白领/学生",
-        "bystander": "关注社会话题的大众"
+        "core": "科技 early adopters",
+        "diffusion": "AI/互联网从业者",
+        "bystander": "关注科技趋势的大众"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：30s生活vlog；衍：小红书图文+UGC征集",
-      "recommended_creator_type": "生活方式KOL 1位 + 城市KOC 3-5位",
-      "publish_window": "T+0 18:00-20:00",
+      "content_format": "主：知乎长图文/B站深度解读；衍：抖音切片",
+      "recommended_creator_type": "科技垂类KOL 2位 + 知乎答主 1位",
+      "publish_window": "T+1 10:00-12:00",
       "production_cycle": "一天",
       "budget_level": "中",
-      "estimated_cpm": 35,
-      "estimated_cpe": 1.3,
+      "estimated_cpm": 28,
+      "estimated_cpe": 1.5,
       "risks": [
         "避免过度夸张产品能力",
         "内容发布前需品牌/合规审核",
-        "避免涉及特殊群体或医疗/健康功效承诺"
+        "技术表述需准确，避免攻击竞品"
       ],
       "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
+        "听不懂？眼镜直接帮我翻译了",
+        "出国旅行，我只带了一副眼镜",
+        "语言不再是障碍"
       ],
       "similar_historical_case": {
-        "case": "城市烟火气记录",
-        "roi": 4.0,
-        "note": "生活方式内容小红书互动率高"
+        "case": "千问发布会解读",
+        "roi": 3.8,
+        "note": "技术向内容适合B站/知乎长图文"
       },
       "rank": 1
     },
     {
-      "topic_name": "中央决定任职 省委书记为何还要选举",
+      "topic_name": "多所高校宣布调整外语学院",
       "platform": "头条热榜",
-      "heat_score": 100.0,
-      "relevance_score": 8,
+      "heat_score": 94.1,
+      "relevance_score": 16,
       "safety_score": 95,
-      "timeliness_score": 94.8,
-      "creativity_score": 50,
-      "ride_score": 77.1,
-      "create_score": 54.0,
+      "timeliness_score": 94.2,
+      "creativity_score": 55,
+      "ride_score": 76.7,
+      "create_score": 57.2,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分77.1）",
-      "explode_time": "2026-12-01 22:07",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.7）",
+      "explode_time": "2026-12-02 23:29",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
+      "product_hook": "实时翻译",
       "entry_angles": [
-        "热点POV：用第一视角走进「中央决定任职 省委书记为何还要选举」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「中央决定任职 省委书记为何还要选举」相关的小任务"
+        "翻译场景：用眼镜看懂「多所高校宣布调整外语学院」里的外语/外地方言",
+        "热点POV：用第一视角走进「多所高校宣布调整外语学院」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「多所高校宣布调整外语学院」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -106,33 +108,33 @@
         "内容发布前需品牌/合规审核"
       ],
       "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
+        "听不懂？眼镜直接帮我翻译了",
+        "出国旅行，我只带了一副眼镜",
+        "语言不再是障碍"
       ],
       "similar_historical_case": null,
       "rank": 2
     },
     {
-      "topic_name": "英伟达准备把整柜超算塞进火箭上天",
+      "topic_name": "文明交通 共启新程",
       "platform": "头条热榜",
-      "heat_score": 98.3,
+      "heat_score": 97.0,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.7,
+      "timeliness_score": 94.5,
       "creativity_score": 50,
-      "ride_score": 76.4,
-      "create_score": 53.8,
+      "ride_score": 76.0,
+      "create_score": 53.6,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.4）",
-      "explode_time": "2026-12-01 21:07",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.0）",
+      "explode_time": "2026-12-03 01:29",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「英伟达准备把整柜超算塞进火箭上天」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「英伟达准备把整柜超算塞进火箭上天」相关的小任务"
+        "热点POV：用第一视角走进「文明交通 共启新程」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「文明交通 共启新程」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -160,25 +162,25 @@
       "rank": 3
     },
     {
-      "topic_name": "青年学生每年新发艾滋超3000例",
+      "topic_name": "两办：全面实行中小学每天一节体育课",
       "platform": "头条热榜",
-      "heat_score": 94.9,
+      "heat_score": 95.5,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.4,
       "creativity_score": 50,
-      "ride_score": 75.2,
+      "ride_score": 75.4,
       "create_score": 53.3,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.2）",
-      "explode_time": "2026-12-01 19:07",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.4）",
+      "explode_time": "2026-12-03 00:29",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「青年学生每年新发艾滋超3000例」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「青年学生每年新发艾滋超3000例」相关的小任务"
+        "热点POV：用第一视角走进「两办：全面实行中小学每天一节体育课」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「两办：全面实行中小学每天一节体育课」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -206,26 +208,25 @@
       "rank": 4
     },
     {
-      "topic_name": "夫妻先后确诊肠癌 医生这样解释",
+      "topic_name": "HIV感染者赤膊拍照被健身房退卡",
       "platform": "头条热榜",
-      "heat_score": 84.6,
-      "relevance_score": 26,
+      "heat_score": 89.6,
+      "relevance_score": 18,
       "safety_score": 83,
-      "timeliness_score": 93.5,
-      "creativity_score": 90,
+      "timeliness_score": 93.8,
+      "creativity_score": 85,
       "ride_score": 74.6,
-      "create_score": 65.6,
+      "create_score": 62.3,
       "priority": "A",
       "priority_reason": "【健康/运动】品牌相关度较好，适合借势跟进（综合分74.6）",
-      "explode_time": "2026-12-01 13:07",
+      "explode_time": "2026-12-02 20:29",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "健身自律与科技辅助的新鲜感",
-      "product_hook": "AI识别",
+      "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "AI解读：让眼镜识别并讲解「夫妻先后确诊肠癌 医生这样解释」中的关键元素",
-        "热点POV：用第一视角走进「夫妻先后确诊肠癌 医生这样解释」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「夫妻先后确诊肠癌 医生这样解释」相关的小任务"
+        "热点POV：用第一视角走进「HIV感染者赤膊拍照被健身房退卡」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「HIV感染者赤膊拍照被健身房退卡」相关的小任务"
       ],
       "target_audience": {
         "core": "运动爱好者",
@@ -246,9 +247,9 @@
         "避免涉及特殊群体或医疗/健康功效承诺"
       ],
       "reference_hooks": [
-        "它看懂的，比我想象的多",
-        "身边的一切突然有了答案",
-        "AI眼镜成了我的百科全书"
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
       ],
       "similar_historical_case": {
         "case": "跑步POV记录",
@@ -258,25 +259,25 @@
       "rank": 5
     },
     {
-      "topic_name": "日本被美国敲了一笔大竹杠",
+      "topic_name": "韩国和日本在人口增长上开始分化",
       "platform": "头条热榜",
-      "heat_score": 93.1,
+      "heat_score": 92.6,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.2,
+      "timeliness_score": 94.1,
       "creativity_score": 50,
-      "ride_score": 74.5,
-      "create_score": 53.0,
+      "ride_score": 74.3,
+      "create_score": 52.9,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.5）",
-      "explode_time": "2026-12-01 18:07",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.3）",
+      "explode_time": "2026-12-02 22:29",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「日本被美国敲了一笔大竹杠」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「日本被美国敲了一笔大竹杠」相关的小任务"
+        "热点POV：用第一视角走进「韩国和日本在人口增长上开始分化」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「韩国和日本在人口增长上开始分化」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -304,71 +305,76 @@
       "rank": 6
     },
     {
-      "topic_name": "于东来余承东聚餐",
+      "topic_name": "小伙血压200没感觉 医生开3克盐处方",
       "platform": "头条热榜",
-      "heat_score": 91.4,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 94.1,
-      "creativity_score": 50,
-      "ride_score": 73.9,
-      "create_score": 52.7,
+      "heat_score": 80.7,
+      "relevance_score": 18,
+      "safety_score": 98,
+      "timeliness_score": 92.9,
+      "creativity_score": 85,
+      "ride_score": 74.3,
+      "create_score": 63.9,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.9）",
-      "explode_time": "2026-12-01 17:07",
-      "lifecycle": "峰值期",
+      "priority_reason": "【健康/运动】品牌相关度较好，适合借势跟进（综合分74.3）",
+      "explode_time": "2026-12-02 14:29",
+      "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
+      "core_emotion": "健身自律与科技辅助的新鲜感",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「于东来余承东聚餐」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「于东来余承东聚餐」相关的小任务"
+        "热点POV：用第一视角走进「小伙血压200没感觉 医生开3克盐处方」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「小伙血压200没感觉 医生开3克盐处方」相关的小任务"
       ],
       "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
+        "core": "运动爱好者",
+        "diffusion": "健身新手/都市白领",
+        "bystander": "关注健康生活方式的大众"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
+      "content_format": "主：15s运动短视频；衍：图文笔记",
+      "recommended_creator_type": "运动垂类KOC 2-3位",
+      "publish_window": "T+1 07:00-09:00",
       "production_cycle": "半天",
       "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
+      "estimated_cpm": 35,
+      "estimated_cpe": 1.2,
       "risks": [
         "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
+        "内容发布前需品牌/合规审核",
+        "避免涉及特殊群体或医疗/健康功效承诺"
       ],
       "reference_hooks": [
         "这个热点，我用眼镜跟了",
         "换个视角看这件事",
         "眼镜里的世界原来可以这样"
       ],
-      "similar_historical_case": null,
+      "similar_historical_case": {
+        "case": "跑步POV记录",
+        "roi": 2.8,
+        "note": "运动场景强调安全与数据播报"
+      },
       "rank": 7
     },
     {
-      "topic_name": "24岁女主播深夜遭人入室杀害",
+      "topic_name": "研究：心梗脑梗发病前30年身体已报警",
       "platform": "头条热榜",
-      "heat_score": 89.7,
+      "heat_score": 91.1,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.0,
       "creativity_score": 50,
-      "ride_score": 73.3,
-      "create_score": 52.5,
+      "ride_score": 73.8,
+      "create_score": 52.7,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.3）",
-      "explode_time": "2026-12-01 16:07",
-      "lifecycle": "上升期",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.8）",
+      "explode_time": "2026-12-02 21:29",
+      "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「24岁女主播深夜遭人入室杀害」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「24岁女主播深夜遭人入室杀害」相关的小任务"
+        "热点POV：用第一视角走进「研究：心梗脑梗发病前30年身体已报警」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「研究：心梗脑梗发病前30年身体已报警」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -396,25 +402,25 @@
       "rank": 8
     },
     {
-      "topic_name": "滴滴充电已成为更多车主的首选了吗",
+      "topic_name": "方程豹鲨鱼21.68万",
       "platform": "头条热榜",
-      "heat_score": 88.0,
+      "heat_score": 88.1,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.8,
+      "timeliness_score": 93.7,
       "creativity_score": 50,
       "ride_score": 72.7,
       "create_score": 52.2,
       "priority": "A",
       "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.7）",
-      "explode_time": "2026-12-01 15:07",
+      "explode_time": "2026-12-02 19:29",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「滴滴充电已成为更多车主的首选了吗」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「滴滴充电已成为更多车主的首选了吗」相关的小任务"
+        "热点POV：用第一视角走进「方程豹鲨鱼21.68万」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「方程豹鲨鱼21.68万」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -442,55 +448,49 @@
       "rank": 9
     },
     {
-      "topic_name": "美国210万未成年人AI聊天记录将拍卖",
-      "platform": "百度热搜",
-      "heat_score": 63.2,
-      "relevance_score": 53,
+      "topic_name": "女正部王莉霞贪1.44亿被判无期",
+      "platform": "头条热榜",
+      "heat_score": 86.6,
+      "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 83.5,
-      "creativity_score": 75,
-      "ride_score": 72.2,
-      "create_score": 70.0,
+      "timeliness_score": 93.5,
+      "creativity_score": 50,
+      "ride_score": 72.1,
+      "create_score": 52.0,
       "priority": "A",
-      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分72.2）",
-      "explode_time": "2026-11-30 04:07",
-      "lifecycle": "延续期",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.1）",
+      "explode_time": "2026-12-02 18:29",
+      "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "对新技术的好奇与讨论热情",
-      "product_hook": "第一视角、会议纪要",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "POV实测：戴上眼镜直击「美国210万未成年人AI聊天记录将拍卖」现场",
-        "办公场景：把「美国210万未成年人AI聊天记录将拍卖」的讨论一键整理成纪要",
-        "热点POV：用第一视角走进「美国210万未成年人AI聊天记录将拍卖」的真实场景"
+        "热点POV：用第一视角走进「女正部王莉霞贪1.44亿被判无期」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「女正部王莉霞贪1.44亿被判无期」相关的小任务"
       ],
       "target_audience": {
-        "core": "科技 early adopters",
-        "diffusion": "AI/互联网从业者",
-        "bystander": "关注科技趋势的大众"
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：知乎长图文/B站深度解读；衍：抖音切片",
-      "recommended_creator_type": "科技垂类KOL 2位 + 知乎答主 1位",
-      "publish_window": "T+1 10:00-12:00",
-      "production_cycle": "一天",
-      "budget_level": "中",
-      "estimated_cpm": 28,
-      "estimated_cpe": 1.5,
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
       "risks": [
         "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核",
-        "技术表述需准确，避免攻击竞品"
+        "内容发布前需品牌/合规审核"
       ],
       "reference_hooks": [
-        "戴上它，我看见了不一样的世界",
-        "第一视角，才是真实的生活",
-        "看到即拍到，不再错过瞬间"
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
       ],
-      "similar_historical_case": {
-        "case": "千问发布会解读",
-        "roi": 3.8,
-        "note": "技术向内容适合B站/知乎长图文"
-      },
+      "similar_historical_case": null,
       "rank": 10
     }
   ],
@@ -558,7 +558,7 @@
         "避开特殊群体",
         "城市选择需有代表性"
       ],
-      "id": "2026-12-02-B001",
+      "id": "2026-12-03-B001",
       "heat_score": 68,
       "relevance_score": 82,
       "safety_score": 87,
@@ -629,7 +629,7 @@
         "避免影射具体公司文化",
         "不要强化职场对立情绪"
       ],
-      "id": "2026-12-02-B002",
+      "id": "2026-12-03-B002",
       "heat_score": 71,
       "relevance_score": 84,
       "safety_score": 86,
@@ -702,7 +702,7 @@
         "注意用户隐私与内容审核",
         "避免过度浪漫化陌生人社交风险"
       ],
-      "id": "2026-12-02-B003",
+      "id": "2026-12-03-B003",
       "heat_score": 74,
       "relevance_score": 86,
       "safety_score": 85,
