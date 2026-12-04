@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "updatedAt": "2026-12-02T22:29:44Z",
+  "date": "2026-12-04",
+  "updatedAt": "2026-12-04T01:50:24Z",
   "sources": [
     {
       "name": "头条热榜",
@@ -17,78 +17,25 @@
   ],
   "a_ride_hot_topics": [
     {
-      "topic_name": "DeepSeek交出国产芯片最需要的命脉",
+      "topic_name": "河南省委书记代省长先后调研胖东来",
       "platform": "头条热榜",
       "heat_score": 100.0,
-      "relevance_score": 33,
+      "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.8,
-      "creativity_score": 70,
-      "ride_score": 83.1,
-      "create_score": 67.8,
+      "creativity_score": 50,
+      "ride_score": 77.1,
+      "create_score": 54.0,
       "priority": "A",
-      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分83.1）",
-      "explode_time": "2026-12-03 03:29",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "对新技术的好奇与讨论热情",
-      "product_hook": "实时翻译",
-      "entry_angles": [
-        "翻译场景：用眼镜看懂「DeepSeek交出国产芯片最需要的命脉」里的外语/外地方言",
-        "热点POV：用第一视角走进「DeepSeek交出国产芯片最需要的命脉」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「DeepSeek交出国产芯片最需要的命脉」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技 early adopters",
-        "diffusion": "AI/互联网从业者",
-        "bystander": "关注科技趋势的大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：知乎长图文/B站深度解读；衍：抖音切片",
-      "recommended_creator_type": "科技垂类KOL 2位 + 知乎答主 1位",
-      "publish_window": "T+1 10:00-12:00",
-      "production_cycle": "一天",
-      "budget_level": "中",
-      "estimated_cpm": 28,
-      "estimated_cpe": 1.5,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核",
-        "技术表述需准确，避免攻击竞品"
-      ],
-      "reference_hooks": [
-        "听不懂？眼镜直接帮我翻译了",
-        "出国旅行，我只带了一副眼镜",
-        "语言不再是障碍"
-      ],
-      "similar_historical_case": {
-        "case": "千问发布会解读",
-        "roi": 3.8,
-        "note": "技术向内容适合B站/知乎长图文"
-      },
-      "rank": 1
-    },
-    {
-      "topic_name": "多所高校宣布调整外语学院",
-      "platform": "头条热榜",
-      "heat_score": 94.1,
-      "relevance_score": 16,
-      "safety_score": 95,
-      "timeliness_score": 94.2,
-      "creativity_score": 55,
-      "ride_score": 76.7,
-      "create_score": 57.2,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.7）",
-      "explode_time": "2026-12-02 23:29",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分77.1）",
+      "explode_time": "2026-12-04 06:50",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "实时翻译",
+      "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "翻译场景：用眼镜看懂「多所高校宣布调整外语学院」里的外语/外地方言",
-        "热点POV：用第一视角走进「多所高校宣布调整外语学院」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「多所高校宣布调整外语学院」相关的小任务"
+        "热点POV：用第一视角走进「河南省委书记代省长先后调研胖东来」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「河南省委书记代省长先后调研胖东来」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -108,33 +55,79 @@
         "内容发布前需品牌/合规审核"
       ],
       "reference_hooks": [
-        "听不懂？眼镜直接帮我翻译了",
-        "出国旅行，我只带了一副眼镜",
-        "语言不再是障碍"
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
       ],
       "similar_historical_case": null,
-      "rank": 2
+      "rank": 1
     },
     {
-      "topic_name": "文明交通 共启新程",
+      "topic_name": "金正恩结束访华 站车门前挥手作别",
       "platform": "头条热榜",
-      "heat_score": 97.0,
+      "heat_score": 98.3,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.5,
+      "timeliness_score": 94.7,
       "creativity_score": 50,
-      "ride_score": 76.0,
-      "create_score": 53.6,
+      "ride_score": 76.4,
+      "create_score": 53.8,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.0）",
-      "explode_time": "2026-12-03 01:29",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.4）",
+      "explode_time": "2026-12-04 05:50",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「文明交通 共启新程」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「文明交通 共启新程」相关的小任务"
+        "热点POV：用第一视角走进「金正恩结束访华 站车门前挥手作别」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「金正恩结束访华 站车门前挥手作别」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 2
+    },
+    {
+      "topic_name": "“冰雪+”乘数效应持续释放",
+      "platform": "头条热榜",
+      "heat_score": 96.5,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.5,
+      "creativity_score": 50,
+      "ride_score": 75.8,
+      "create_score": 53.5,
+      "priority": "A",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.8）",
+      "explode_time": "2026-12-04 04:50",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「“冰雪+”乘数效应持续释放」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「“冰雪+”乘数效应持续释放」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -162,25 +155,76 @@
       "rank": 3
     },
     {
-      "topic_name": "两办：全面实行中小学每天一节体育课",
+      "topic_name": "特朗普：不想在我领导下出现金融崩溃",
       "platform": "头条热榜",
-      "heat_score": 95.5,
+      "heat_score": 91.3,
+      "relevance_score": 25,
+      "safety_score": 80,
+      "timeliness_score": 94.1,
+      "creativity_score": 70,
+      "ride_score": 75.3,
+      "create_score": 60.6,
+      "priority": "A",
+      "priority_reason": "【职场/办公】品牌相关度较好，适合借势跟进（综合分75.3）",
+      "explode_time": "2026-12-04 01:50",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "打工人对效率焦虑与「科技减负」的期待",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「特朗普：不想在我领导下出现金融崩溃」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「特朗普：不想在我领导下出现金融崩溃」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "25-35岁都市白领",
+        "diffusion": "职场新人/中层管理者",
+        "bystander": "对AI工具感兴趣的大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s真人实测短视频；衍：3张图文笔记+1条口播",
+      "recommended_creator_type": "垂类职场KOL 1位 + 生活方式KOC 3-5位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "中",
+      "estimated_cpm": 32,
+      "estimated_cpe": 1.1,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核",
+        "不要涉及具体公司/领导负面"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": {
+        "case": "通勤效率神器",
+        "roi": 6.2,
+        "note": "去年同期类似选题，POV形式ROI达1:6.2"
+      },
+      "rank": 4
+    },
+    {
+      "topic_name": "张展硕破尘封14年世界纪录夺冠",
+      "platform": "头条热榜",
+      "heat_score": 94.8,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.4,
       "creativity_score": 50,
-      "ride_score": 75.4,
-      "create_score": 53.3,
+      "ride_score": 75.2,
+      "create_score": 53.2,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.4）",
-      "explode_time": "2026-12-03 00:29",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.2）",
+      "explode_time": "2026-12-04 03:50",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「两办：全面实行中小学每天一节体育课」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「两办：全面实行中小学每天一节体育课」相关的小任务"
+        "热点POV：用第一视角走进「张展硕破尘封14年世界纪录夺冠」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「张展硕破尘封14年世界纪录夺冠」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -205,79 +249,28 @@
         "眼镜里的世界原来可以这样"
       ],
       "similar_historical_case": null,
-      "rank": 4
-    },
-    {
-      "topic_name": "HIV感染者赤膊拍照被健身房退卡",
-      "platform": "头条热榜",
-      "heat_score": 89.6,
-      "relevance_score": 18,
-      "safety_score": 83,
-      "timeliness_score": 93.8,
-      "creativity_score": 85,
-      "ride_score": 74.6,
-      "create_score": 62.3,
-      "priority": "A",
-      "priority_reason": "【健康/运动】品牌相关度较好，适合借势跟进（综合分74.6）",
-      "explode_time": "2026-12-02 20:29",
-      "lifecycle": "上升期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "健身自律与科技辅助的新鲜感",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「HIV感染者赤膊拍照被健身房退卡」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「HIV感染者赤膊拍照被健身房退卡」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "运动爱好者",
-        "diffusion": "健身新手/都市白领",
-        "bystander": "关注健康生活方式的大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15s运动短视频；衍：图文笔记",
-      "recommended_creator_type": "运动垂类KOC 2-3位",
-      "publish_window": "T+1 07:00-09:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 35,
-      "estimated_cpe": 1.2,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核",
-        "避免涉及特殊群体或医疗/健康功效承诺"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": {
-        "case": "跑步POV记录",
-        "roi": 2.8,
-        "note": "运动场景强调安全与数据播报"
-      },
       "rank": 5
     },
     {
-      "topic_name": "韩国和日本在人口增长上开始分化",
+      "topic_name": "DeepSeek联手华为硬气",
       "platform": "头条热榜",
-      "heat_score": 92.6,
+      "heat_score": 93.0,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.1,
+      "timeliness_score": 94.2,
       "creativity_score": 50,
-      "ride_score": 74.3,
-      "create_score": 52.9,
+      "ride_score": 74.5,
+      "create_score": 53.0,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.3）",
-      "explode_time": "2026-12-02 22:29",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.5）",
+      "explode_time": "2026-12-04 02:50",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「韩国和日本在人口增长上开始分化」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「韩国和日本在人口增长上开始分化」相关的小任务"
+        "热点POV：用第一视角走进「DeepSeek联手华为硬气」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「DeepSeek联手华为硬气」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -305,76 +298,71 @@
       "rank": 6
     },
     {
-      "topic_name": "小伙血压200没感觉 医生开3克盐处方",
+      "topic_name": "当成年人的友情屡上热搜",
       "platform": "头条热榜",
-      "heat_score": 80.7,
-      "relevance_score": 18,
-      "safety_score": 98,
-      "timeliness_score": 92.9,
-      "creativity_score": 85,
-      "ride_score": 74.3,
-      "create_score": 63.9,
+      "heat_score": 89.6,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.0,
+      "creativity_score": 50,
+      "ride_score": 73.3,
+      "create_score": 52.4,
       "priority": "A",
-      "priority_reason": "【健康/运动】品牌相关度较好，适合借势跟进（综合分74.3）",
-      "explode_time": "2026-12-02 14:29",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.3）",
+      "explode_time": "2026-12-04 00:50",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "健身自律与科技辅助的新鲜感",
+      "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「小伙血压200没感觉 医生开3克盐处方」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「小伙血压200没感觉 医生开3克盐处方」相关的小任务"
+        "热点POV：用第一视角走进「当成年人的友情屡上热搜」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「当成年人的友情屡上热搜」相关的小任务"
       ],
       "target_audience": {
-        "core": "运动爱好者",
-        "diffusion": "健身新手/都市白领",
-        "bystander": "关注健康生活方式的大众"
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15s运动短视频；衍：图文笔记",
-      "recommended_creator_type": "运动垂类KOC 2-3位",
-      "publish_window": "T+1 07:00-09:00",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
       "production_cycle": "半天",
       "budget_level": "低",
-      "estimated_cpm": 35,
-      "estimated_cpe": 1.2,
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
       "risks": [
         "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核",
-        "避免涉及特殊群体或医疗/健康功效承诺"
+        "内容发布前需品牌/合规审核"
       ],
       "reference_hooks": [
         "这个热点，我用眼镜跟了",
         "换个视角看这件事",
         "眼镜里的世界原来可以这样"
       ],
-      "similar_historical_case": {
-        "case": "跑步POV记录",
-        "roi": 2.8,
-        "note": "运动场景强调安全与数据播报"
-      },
+      "similar_historical_case": null,
       "rank": 7
     },
     {
-      "topic_name": "研究：心梗脑梗发病前30年身体已报警",
+      "topic_name": "马健：现在球员教练都不想去国家队",
       "platform": "头条热榜",
-      "heat_score": 91.1,
+      "heat_score": 87.8,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.0,
+      "timeliness_score": 93.8,
       "creativity_score": 50,
-      "ride_score": 73.8,
-      "create_score": 52.7,
+      "ride_score": 72.6,
+      "create_score": 52.2,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.8）",
-      "explode_time": "2026-12-02 21:29",
-      "lifecycle": "峰值期",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.6）",
+      "explode_time": "2026-12-03 23:50",
+      "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「研究：心梗脑梗发病前30年身体已报警」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「研究：心梗脑梗发病前30年身体已报警」相关的小任务"
+        "热点POV：用第一视角走进「马健：现在球员教练都不想去国家队」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「马健：现在球员教练都不想去国家队」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -402,25 +390,25 @@
       "rank": 8
     },
     {
-      "topic_name": "方程豹鲨鱼21.68万",
+      "topic_name": "日本进攻性武器扎堆部署",
       "platform": "头条热榜",
-      "heat_score": 88.1,
+      "heat_score": 86.1,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 93.7,
       "creativity_score": 50,
-      "ride_score": 72.7,
-      "create_score": 52.2,
+      "ride_score": 72.0,
+      "create_score": 51.9,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.7）",
-      "explode_time": "2026-12-02 19:29",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.0）",
+      "explode_time": "2026-12-03 22:50",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「方程豹鲨鱼21.68万」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「方程豹鲨鱼21.68万」相关的小任务"
+        "热点POV：用第一视角走进「日本进攻性武器扎堆部署」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「日本进攻性武器扎堆部署」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -448,25 +436,25 @@
       "rank": 9
     },
     {
-      "topic_name": "女正部王莉霞贪1.44亿被判无期",
+      "topic_name": "南方多地为何大回暖",
       "platform": "头条热榜",
-      "heat_score": 86.6,
+      "heat_score": 84.3,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 93.5,
       "creativity_score": 50,
-      "ride_score": 72.1,
-      "create_score": 52.0,
+      "ride_score": 71.3,
+      "create_score": 51.6,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.1）",
-      "explode_time": "2026-12-02 18:29",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分71.3）",
+      "explode_time": "2026-12-03 21:50",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「女正部王莉霞贪1.44亿被判无期」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「女正部王莉霞贪1.44亿被判无期」相关的小任务"
+        "热点POV：用第一视角走进「南方多地为何大回暖」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「南方多地为何大回暖」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -558,7 +546,7 @@
         "避开特殊群体",
         "城市选择需有代表性"
       ],
-      "id": "2026-12-03-B001",
+      "id": "2026-12-04-B001",
       "heat_score": 68,
       "relevance_score": 82,
       "safety_score": 87,
@@ -629,7 +617,7 @@
         "避免影射具体公司文化",
         "不要强化职场对立情绪"
       ],
-      "id": "2026-12-03-B002",
+      "id": "2026-12-04-B002",
       "heat_score": 71,
       "relevance_score": 84,
       "safety_score": 86,
@@ -702,7 +690,7 @@
         "注意用户隐私与内容审核",
         "避免过度浪漫化陌生人社交风险"
       ],
-      "id": "2026-12-03-B003",
+      "id": "2026-12-04-B003",
       "heat_score": 74,
       "relevance_score": 86,
       "safety_score": 85,
