@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-04T01:50:24Z",
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T08:52:03Z",
   "sources": [
     {
       "name": "头条热榜",
@@ -17,7 +17,110 @@
   ],
   "a_ride_hot_topics": [
     {
-      "topic_name": "河南省委书记代省长先后调研胖东来",
+      "topic_name": "未来10年孩子要往这些方向培养",
+      "platform": "头条热榜",
+      "heat_score": 86.2,
+      "relevance_score": 26,
+      "safety_score": 98,
+      "timeliness_score": 93.5,
+      "creativity_score": 95,
+      "ride_score": 78.4,
+      "create_score": 70.1,
+      "priority": "A",
+      "priority_reason": "【生活/社会】品牌相关度较好，适合借势跟进（综合分78.4）",
+      "explode_time": "2026-12-05 04:52",
+      "lifecycle": "上升期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "对生活温度与社会话题的共鸣",
+      "product_hook": "AR导航",
+      "entry_angles": [
+        "城市探索：不掏手机也能抵达「未来10年孩子要往这些方向培养」相关地点",
+        "热点POV：用第一视角走进「未来10年孩子要往这些方向培养」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「未来10年孩子要往这些方向培养」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "生活方式爱好者",
+        "diffusion": "年轻白领/学生",
+        "bystander": "关注社会话题的大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：30s生活vlog；衍：小红书图文+UGC征集",
+      "recommended_creator_type": "生活方式KOL 1位 + 城市KOC 3-5位",
+      "publish_window": "T+0 18:00-20:00",
+      "production_cycle": "一天",
+      "budget_level": "中",
+      "estimated_cpm": 35,
+      "estimated_cpe": 1.3,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核",
+        "避免涉及特殊群体或医疗/健康功效承诺"
+      ],
+      "reference_hooks": [
+        "不低头，也能找到路",
+        "复杂路口，眼镜告诉我往哪走",
+        "城市探索不再迷路"
+      ],
+      "similar_historical_case": {
+        "case": "城市烟火气记录",
+        "roi": 4.0,
+        "note": "生活方式内容小红书互动率高"
+      },
+      "rank": 1
+    },
+    {
+      "topic_name": "业内：后续房价或全面上涨",
+      "platform": "头条热榜",
+      "heat_score": 89.3,
+      "relevance_score": 18,
+      "safety_score": 98,
+      "timeliness_score": 93.8,
+      "creativity_score": 90,
+      "ride_score": 77.7,
+      "create_score": 66.5,
+      "priority": "A",
+      "priority_reason": "【生活/社会】品牌相关度较好，适合借势跟进（综合分77.7）",
+      "explode_time": "2026-12-05 06:52",
+      "lifecycle": "上升期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "对生活温度与社会话题的共鸣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「业内：后续房价或全面上涨」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「业内：后续房价或全面上涨」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "生活方式爱好者",
+        "diffusion": "年轻白领/学生",
+        "bystander": "关注社会话题的大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：30s生活vlog；衍：小红书图文+UGC征集",
+      "recommended_creator_type": "生活方式KOL 1位 + 城市KOC 3-5位",
+      "publish_window": "T+0 18:00-20:00",
+      "production_cycle": "一天",
+      "budget_level": "中",
+      "estimated_cpm": 35,
+      "estimated_cpe": 1.3,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核",
+        "避免涉及特殊群体或医疗/健康功效承诺"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": {
+        "case": "城市烟火气记录",
+        "roi": 4.0,
+        "note": "生活方式内容小红书互动率高"
+      },
+      "rank": 2
+    },
+    {
+      "topic_name": "国务院安委会挂牌督办26死隧道事故",
       "platform": "头条热榜",
       "heat_score": 100.0,
       "relevance_score": 8,
@@ -28,106 +131,14 @@
       "create_score": 54.0,
       "priority": "A",
       "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分77.1）",
-      "explode_time": "2026-12-04 06:50",
+      "explode_time": "2026-12-05 13:52",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「河南省委书记代省长先后调研胖东来」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「河南省委书记代省长先后调研胖东来」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
-      "rank": 1
-    },
-    {
-      "topic_name": "金正恩结束访华 站车门前挥手作别",
-      "platform": "头条热榜",
-      "heat_score": 98.3,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 94.7,
-      "creativity_score": 50,
-      "ride_score": 76.4,
-      "create_score": 53.8,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.4）",
-      "explode_time": "2026-12-04 05:50",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「金正恩结束访华 站车门前挥手作别」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「金正恩结束访华 站车门前挥手作别」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
-      "rank": 2
-    },
-    {
-      "topic_name": "“冰雪+”乘数效应持续释放",
-      "platform": "头条热榜",
-      "heat_score": 96.5,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 94.5,
-      "creativity_score": 50,
-      "ride_score": 75.8,
-      "create_score": 53.5,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.8）",
-      "explode_time": "2026-12-04 04:50",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「“冰雪+”乘数效应持续释放」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「“冰雪+”乘数效应持续释放」相关的小任务"
+        "热点POV：用第一视角走进「国务院安委会挂牌督办26死隧道事故」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「国务院安委会挂牌督办26死隧道事故」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -155,76 +166,71 @@
       "rank": 3
     },
     {
-      "topic_name": "特朗普：不想在我领导下出现金融崩溃",
+      "topic_name": "C罗988球",
       "platform": "头条热榜",
-      "heat_score": 91.3,
-      "relevance_score": 25,
-      "safety_score": 80,
-      "timeliness_score": 94.1,
-      "creativity_score": 70,
-      "ride_score": 75.3,
-      "create_score": 60.6,
+      "heat_score": 98.5,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.7,
+      "creativity_score": 50,
+      "ride_score": 76.5,
+      "create_score": 53.8,
       "priority": "A",
-      "priority_reason": "【职场/办公】品牌相关度较好，适合借势跟进（综合分75.3）",
-      "explode_time": "2026-12-04 01:50",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.5）",
+      "explode_time": "2026-12-05 12:52",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "打工人对效率焦虑与「科技减负」的期待",
+      "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「特朗普：不想在我领导下出现金融崩溃」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「特朗普：不想在我领导下出现金融崩溃」相关的小任务"
+        "热点POV：用第一视角走进「C罗988球」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「C罗988球」相关的小任务"
       ],
       "target_audience": {
-        "core": "25-35岁都市白领",
-        "diffusion": "职场新人/中层管理者",
-        "bystander": "对AI工具感兴趣的大众"
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s真人实测短视频；衍：3张图文笔记+1条口播",
-      "recommended_creator_type": "垂类职场KOL 1位 + 生活方式KOC 3-5位",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
       "publish_window": "T+0 12:00-14:00",
       "production_cycle": "半天",
-      "budget_level": "中",
-      "estimated_cpm": 32,
-      "estimated_cpe": 1.1,
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
       "risks": [
         "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核",
-        "不要涉及具体公司/领导负面"
+        "内容发布前需品牌/合规审核"
       ],
       "reference_hooks": [
         "这个热点，我用眼镜跟了",
         "换个视角看这件事",
         "眼镜里的世界原来可以这样"
       ],
-      "similar_historical_case": {
-        "case": "通勤效率神器",
-        "roi": 6.2,
-        "note": "去年同期类似选题，POV形式ROI达1:6.2"
-      },
+      "similar_historical_case": null,
       "rank": 4
     },
     {
-      "topic_name": "张展硕破尘封14年世界纪录夺冠",
+      "topic_name": "我国机械工业加速向“新”",
       "platform": "头条热榜",
-      "heat_score": 94.8,
+      "heat_score": 96.9,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.4,
+      "timeliness_score": 94.5,
       "creativity_score": 50,
-      "ride_score": 75.2,
-      "create_score": 53.2,
+      "ride_score": 75.9,
+      "create_score": 53.6,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.2）",
-      "explode_time": "2026-12-04 03:50",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.9）",
+      "explode_time": "2026-12-05 11:52",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「张展硕破尘封14年世界纪录夺冠」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「张展硕破尘封14年世界纪录夺冠」相关的小任务"
+        "热点POV：用第一视角走进「我国机械工业加速向“新”」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「我国机械工业加速向“新”」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -252,25 +258,25 @@
       "rank": 5
     },
     {
-      "topic_name": "DeepSeek联手华为硬气",
+      "topic_name": "华人厨师在纽约地铁被殴打身亡",
       "platform": "头条热榜",
-      "heat_score": 93.0,
+      "heat_score": 95.4,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.2,
+      "timeliness_score": 94.4,
       "creativity_score": 50,
-      "ride_score": 74.5,
-      "create_score": 53.0,
+      "ride_score": 75.4,
+      "create_score": 53.3,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.5）",
-      "explode_time": "2026-12-04 02:50",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.4）",
+      "explode_time": "2026-12-05 10:52",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「DeepSeek联手华为硬气」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「DeepSeek联手华为硬气」相关的小任务"
+        "热点POV：用第一视角走进「华人厨师在纽约地铁被殴打身亡」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「华人厨师在纽约地铁被殴打身亡」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -298,25 +304,25 @@
       "rank": 6
     },
     {
-      "topic_name": "当成年人的友情屡上热搜",
+      "topic_name": "台前舰长参观解放军战舰：与有荣焉",
       "platform": "头条热榜",
-      "heat_score": 89.6,
+      "heat_score": 93.9,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.0,
+      "timeliness_score": 94.2,
       "creativity_score": 50,
-      "ride_score": 73.3,
-      "create_score": 52.4,
+      "ride_score": 74.8,
+      "create_score": 53.1,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.3）",
-      "explode_time": "2026-12-04 00:50",
-      "lifecycle": "上升期",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.8）",
+      "explode_time": "2026-12-05 09:52",
+      "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「当成年人的友情屡上热搜」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「当成年人的友情屡上热搜」相关的小任务"
+        "热点POV：用第一视角走进「台前舰长参观解放军战舰：与有荣焉」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「台前舰长参观解放军战舰：与有荣焉」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -344,25 +350,25 @@
       "rank": 7
     },
     {
-      "topic_name": "马健：现在球员教练都不想去国家队",
+      "topic_name": "被困大巴乘客：当时听到两声巨响",
       "platform": "头条热榜",
-      "heat_score": 87.8,
+      "heat_score": 92.3,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.8,
+      "timeliness_score": 94.1,
       "creativity_score": 50,
-      "ride_score": 72.6,
-      "create_score": 52.2,
+      "ride_score": 74.2,
+      "create_score": 52.8,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.6）",
-      "explode_time": "2026-12-03 23:50",
-      "lifecycle": "上升期",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.2）",
+      "explode_time": "2026-12-05 08:52",
+      "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「马健：现在球员教练都不想去国家队」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「马健：现在球员教练都不想去国家队」相关的小任务"
+        "热点POV：用第一视角走进「被困大巴乘客：当时听到两声巨响」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「被困大巴乘客：当时听到两声巨响」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -390,25 +396,25 @@
       "rank": 8
     },
     {
-      "topic_name": "日本进攻性武器扎堆部署",
+      "topic_name": "张雪机车新工厂正式动工",
       "platform": "头条热榜",
-      "heat_score": 86.1,
+      "heat_score": 90.8,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.7,
+      "timeliness_score": 94.0,
       "creativity_score": 50,
-      "ride_score": 72.0,
-      "create_score": 51.9,
+      "ride_score": 73.7,
+      "create_score": 52.6,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.0）",
-      "explode_time": "2026-12-03 22:50",
-      "lifecycle": "上升期",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.7）",
+      "explode_time": "2026-12-05 07:52",
+      "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「日本进攻性武器扎堆部署」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「日本进攻性武器扎堆部署」相关的小任务"
+        "热点POV：用第一视角走进「张雪机车新工厂正式动工」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「张雪机车新工厂正式动工」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -436,25 +442,25 @@
       "rank": 9
     },
     {
-      "topic_name": "南方多地为何大回暖",
+      "topic_name": "加油加满和加200有什么区别",
       "platform": "头条热榜",
-      "heat_score": 84.3,
+      "heat_score": 87.7,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.5,
+      "timeliness_score": 93.7,
       "creativity_score": 50,
-      "ride_score": 71.3,
-      "create_score": 51.6,
+      "ride_score": 72.5,
+      "create_score": 52.1,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分71.3）",
-      "explode_time": "2026-12-03 21:50",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.5）",
+      "explode_time": "2026-12-05 05:52",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「南方多地为何大回暖」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「南方多地为何大回暖」相关的小任务"
+        "热点POV：用第一视角走进「加油加满和加200有什么区别」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「加油加满和加200有什么区别」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -546,7 +552,7 @@
         "避开特殊群体",
         "城市选择需有代表性"
       ],
-      "id": "2026-12-04-B001",
+      "id": "2026-12-05-B001",
       "heat_score": 68,
       "relevance_score": 82,
       "safety_score": 87,
@@ -617,7 +623,7 @@
         "避免影射具体公司文化",
         "不要强化职场对立情绪"
       ],
-      "id": "2026-12-04-B002",
+      "id": "2026-12-05-B002",
       "heat_score": 71,
       "relevance_score": 84,
       "safety_score": 86,
@@ -690,7 +696,7 @@
         "注意用户隐私与内容审核",
         "避免过度浪漫化陌生人社交风险"
       ],
-      "id": "2026-12-04-B003",
+      "id": "2026-12-05-B003",
       "heat_score": 74,
       "relevance_score": 86,
       "safety_score": 85,
