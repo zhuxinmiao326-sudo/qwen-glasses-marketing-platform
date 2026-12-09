@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "updatedAt": "2026-12-08T11:42:59Z",
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T12:26:34Z",
   "sources": [
     {
       "name": "头条热榜",
@@ -17,25 +17,25 @@
   ],
   "a_ride_hot_topics": [
     {
-      "topic_name": "甲亢哥被中国美女机器人吓一跳",
+      "topic_name": "科技向新 动能更新",
       "platform": "头条热榜",
-      "heat_score": 94.1,
+      "heat_score": 96.7,
       "relevance_score": 25,
       "safety_score": 95,
-      "timeliness_score": 94.2,
+      "timeliness_score": 94.5,
       "creativity_score": 65,
-      "ride_score": 79.0,
-      "create_score": 62.8,
+      "ride_score": 80.0,
+      "create_score": 63.2,
       "priority": "A",
-      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分79.0）",
-      "explode_time": "2026-12-08 12:42",
+      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分80.0）",
+      "explode_time": "2026-12-09 15:26",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "对新技术的好奇与讨论热情",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「甲亢哥被中国美女机器人吓一跳」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「甲亢哥被中国美女机器人吓一跳」相关的小任务"
+        "热点POV：用第一视角走进「科技向新 动能更新」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「科技向新 动能更新」相关的小任务"
       ],
       "target_audience": {
         "core": "科技 early adopters",
@@ -68,7 +68,7 @@
       "rank": 1
     },
     {
-      "topic_name": "女子列车上霸座自称养128个人",
+      "topic_name": "中纪委连打三“虎”",
       "platform": "头条热榜",
       "heat_score": 100.0,
       "relevance_score": 8,
@@ -79,14 +79,14 @@
       "create_score": 54.0,
       "priority": "A",
       "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分77.1）",
-      "explode_time": "2026-12-08 16:42",
+      "explode_time": "2026-12-09 17:26",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「女子列车上霸座自称养128个人」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「女子列车上霸座自称养128个人」相关的小任务"
+        "热点POV：用第一视角走进「中纪委连打三“虎”」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「中纪委连打三“虎”」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -114,9 +114,9 @@
       "rank": 2
     },
     {
-      "topic_name": "黑人法官宽慰梁杰财案嫌犯引众怒",
+      "topic_name": "“22亿巨贪”杨有林被执行死刑",
       "platform": "头条热榜",
-      "heat_score": 98.5,
+      "heat_score": 98.4,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.7,
@@ -125,14 +125,14 @@
       "create_score": 53.8,
       "priority": "A",
       "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.5）",
-      "explode_time": "2026-12-08 15:42",
+      "explode_time": "2026-12-09 16:26",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「黑人法官宽慰梁杰财案嫌犯引众怒」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「黑人法官宽慰梁杰财案嫌犯引众怒」相关的小任务"
+        "热点POV：用第一视角走进「“22亿巨贪”杨有林被执行死刑」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「“22亿巨贪”杨有林被执行死刑」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -160,25 +160,25 @@
       "rank": 3
     },
     {
-      "topic_name": "这份外贸“成绩单”背后有哪些亮点",
+      "topic_name": "学生添多一碗饭违的是什么“纪”",
       "platform": "头条热榜",
-      "heat_score": 97.1,
+      "heat_score": 95.1,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.5,
+      "timeliness_score": 94.4,
       "creativity_score": 50,
-      "ride_score": 76.0,
-      "create_score": 53.6,
+      "ride_score": 75.3,
+      "create_score": 53.3,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.0）",
-      "explode_time": "2026-12-08 14:42",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.3）",
+      "explode_time": "2026-12-09 14:26",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「这份外贸“成绩单”背后有哪些亮点」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「这份外贸“成绩单”背后有哪些亮点」相关的小任务"
+        "热点POV：用第一视角走进「学生添多一碗饭违的是什么“纪”」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「学生添多一碗饭违的是什么“纪”」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -206,25 +206,25 @@
       "rank": 4
     },
     {
-      "topic_name": "官方回应学生盛2碗米饭被批违纪",
+      "topic_name": "媒体：对巨贪适用死刑击碎腐败侥幸",
       "platform": "头条热榜",
-      "heat_score": 95.6,
+      "heat_score": 93.4,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.4,
+      "timeliness_score": 94.2,
       "creativity_score": 50,
-      "ride_score": 75.4,
-      "create_score": 53.4,
+      "ride_score": 74.6,
+      "create_score": 53.0,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.4）",
-      "explode_time": "2026-12-08 13:42",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.6）",
+      "explode_time": "2026-12-09 13:26",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「官方回应学生盛2碗米饭被批违纪」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「官方回应学生盛2碗米饭被批违纪」相关的小任务"
+        "热点POV：用第一视角走进「媒体：对巨贪适用死刑击碎腐败侥幸」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「媒体：对巨贪适用死刑击碎腐败侥幸」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -252,71 +252,76 @@
       "rank": 5
     },
     {
-      "topic_name": "殷若宁为遇害华人厨师捐款5万美元",
+      "topic_name": "印度关注中国亮出“无人机终结者”",
       "platform": "头条热榜",
-      "heat_score": 91.2,
-      "relevance_score": 8,
+      "heat_score": 82.0,
+      "relevance_score": 25,
       "safety_score": 95,
-      "timeliness_score": 94.0,
-      "creativity_score": 50,
-      "ride_score": 73.8,
-      "create_score": 52.7,
+      "timeliness_score": 93.2,
+      "creativity_score": 65,
+      "ride_score": 74.6,
+      "create_score": 61.0,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.8）",
-      "explode_time": "2026-12-08 10:42",
-      "lifecycle": "峰值期",
+      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分74.6）",
+      "explode_time": "2026-12-09 06:26",
+      "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
+      "core_emotion": "对新技术的好奇与讨论热情",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「殷若宁为遇害华人厨师捐款5万美元」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「殷若宁为遇害华人厨师捐款5万美元」相关的小任务"
+        "热点POV：用第一视角走进「印度关注中国亮出“无人机终结者”」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「印度关注中国亮出“无人机终结者”」相关的小任务"
       ],
       "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
+        "core": "科技 early adopters",
+        "diffusion": "AI/互联网从业者",
+        "bystander": "关注科技趋势的大众"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
+      "content_format": "主：知乎长图文/B站深度解读；衍：抖音切片",
+      "recommended_creator_type": "科技垂类KOL 2位 + 知乎答主 1位",
+      "publish_window": "T+1 10:00-12:00",
+      "production_cycle": "一天",
+      "budget_level": "中",
+      "estimated_cpm": 28,
+      "estimated_cpe": 1.5,
       "risks": [
         "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
+        "内容发布前需品牌/合规审核",
+        "技术表述需准确，避免攻击竞品"
       ],
       "reference_hooks": [
         "这个热点，我用眼镜跟了",
         "换个视角看这件事",
         "眼镜里的世界原来可以这样"
       ],
-      "similar_historical_case": null,
+      "similar_historical_case": {
+        "case": "千问发布会解读",
+        "roi": 3.8,
+        "note": "技术向内容适合B站/知乎长图文"
+      },
       "rank": 6
     },
     {
-      "topic_name": "中俄一致认为要制止日本再武装图谋",
+      "topic_name": "重庆“虎”罗蔺被双开",
       "platform": "头条热榜",
-      "heat_score": 89.7,
+      "heat_score": 90.2,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.8,
+      "timeliness_score": 94.0,
       "creativity_score": 50,
-      "ride_score": 73.3,
-      "create_score": 52.4,
+      "ride_score": 73.5,
+      "create_score": 52.5,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.3）",
-      "explode_time": "2026-12-08 09:42",
-      "lifecycle": "上升期",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.5）",
+      "explode_time": "2026-12-09 11:26",
+      "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「中俄一致认为要制止日本再武装图谋」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「中俄一致认为要制止日本再武装图谋」相关的小任务"
+        "热点POV：用第一视角走进「重庆“虎”罗蔺被双开」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「重庆“虎”罗蔺被双开」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -344,71 +349,76 @@
       "rank": 7
     },
     {
-      "topic_name": "苹果糖怎么突然火了",
+      "topic_name": "嫣然天使儿童医院与房东达成和解",
       "platform": "头条热榜",
-      "heat_score": 86.7,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 93.5,
-      "creativity_score": 50,
-      "ride_score": 72.1,
-      "create_score": 52.0,
+      "heat_score": 77.0,
+      "relevance_score": 18,
+      "safety_score": 98,
+      "timeliness_score": 92.8,
+      "creativity_score": 85,
+      "ride_score": 73.0,
+      "create_score": 63.3,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.1）",
-      "explode_time": "2026-12-08 07:42",
+      "priority_reason": "【健康/运动】品牌相关度较好，适合借势跟进（综合分73.0）",
+      "explode_time": "2026-12-09 03:26",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
+      "core_emotion": "健身自律与科技辅助的新鲜感",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「苹果糖怎么突然火了」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「苹果糖怎么突然火了」相关的小任务"
+        "热点POV：用第一视角走进「嫣然天使儿童医院与房东达成和解」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「嫣然天使儿童医院与房东达成和解」相关的小任务"
       ],
       "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
+        "core": "运动爱好者",
+        "diffusion": "健身新手/都市白领",
+        "bystander": "关注健康生活方式的大众"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
+      "content_format": "主：15s运动短视频；衍：图文笔记",
+      "recommended_creator_type": "运动垂类KOC 2-3位",
+      "publish_window": "T+1 07:00-09:00",
       "production_cycle": "半天",
       "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
+      "estimated_cpm": 35,
+      "estimated_cpe": 1.2,
       "risks": [
         "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
+        "内容发布前需品牌/合规审核",
+        "避免涉及特殊群体或医疗/健康功效承诺"
       ],
       "reference_hooks": [
         "这个热点，我用眼镜跟了",
         "换个视角看这件事",
         "眼镜里的世界原来可以这样"
       ],
-      "similar_historical_case": null,
+      "similar_historical_case": {
+        "case": "跑步POV记录",
+        "roi": 2.8,
+        "note": "运动场景强调安全与数据播报"
+      },
       "rank": 8
     },
     {
-      "topic_name": "东北虎一秒变脸突然低吼",
+      "topic_name": "金银油集体上涨",
       "platform": "头条热榜",
-      "heat_score": 85.3,
+      "heat_score": 88.5,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.3,
+      "timeliness_score": 93.8,
       "creativity_score": 50,
-      "ride_score": 71.6,
-      "create_score": 51.8,
+      "ride_score": 72.8,
+      "create_score": 52.3,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分71.6）",
-      "explode_time": "2026-12-08 06:42",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.8）",
+      "explode_time": "2026-12-09 10:26",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「东北虎一秒变脸突然低吼」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「东北虎一秒变脸突然低吼」相关的小任务"
+        "热点POV：用第一视角走进「金银油集体上涨」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「金银油集体上涨」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -436,25 +446,25 @@
       "rank": 9
     },
     {
-      "topic_name": "军迷看到“天山”发动机激动不已",
+      "topic_name": "76岁退役飞行员穿歼6飞行服现身航展",
       "platform": "头条热榜",
-      "heat_score": 83.8,
+      "heat_score": 86.9,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.2,
+      "timeliness_score": 93.7,
       "creativity_score": 50,
-      "ride_score": 71.1,
-      "create_score": 51.5,
+      "ride_score": 72.3,
+      "create_score": 52.0,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分71.1）",
-      "explode_time": "2026-12-08 05:42",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.3）",
+      "explode_time": "2026-12-09 09:26",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「军迷看到“天山”发动机激动不已」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「军迷看到“天山”发动机激动不已」相关的小任务"
+        "热点POV：用第一视角走进「76岁退役飞行员穿歼6飞行服现身航展」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「76岁退役飞行员穿歼6飞行服现身航展」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -546,7 +556,7 @@
         "避开特殊群体",
         "城市选择需有代表性"
       ],
-      "id": "2026-12-08-B001",
+      "id": "2026-12-09-B001",
       "heat_score": 68,
       "relevance_score": 82,
       "safety_score": 87,
@@ -617,7 +627,7 @@
         "避免影射具体公司文化",
         "不要强化职场对立情绪"
       ],
-      "id": "2026-12-08-B002",
+      "id": "2026-12-09-B002",
       "heat_score": 71,
       "relevance_score": 84,
       "safety_score": 86,
@@ -690,7 +700,7 @@
         "注意用户隐私与内容审核",
         "避免过度浪漫化陌生人社交风险"
       ],
-      "id": "2026-12-08-B003",
+      "id": "2026-12-09-B003",
       "heat_score": 74,
       "relevance_score": 86,
       "safety_score": 85,
