@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-14T15:22:42Z",
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-15T20:04:39Z",
   "sources": [
     {
       "name": "头条热榜",
@@ -17,127 +17,26 @@
   ],
   "a_ride_hot_topics": [
     {
-      "topic_name": "财政部：明年适当提高养老金",
+      "topic_name": "明年稳楼市方向明确",
       "platform": "头条热榜",
-      "heat_score": 100.0,
-      "relevance_score": 18,
-      "safety_score": 98,
-      "timeliness_score": 89.8,
-      "creativity_score": 90,
-      "ride_score": 80.7,
-      "create_score": 67.9,
-      "priority": "A",
-      "priority_reason": "【生活/社会】品牌相关度较好，适合借势跟进（综合分80.7）",
-      "explode_time": "2026-12-14 20:22",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "对生活温度与社会话题的共鸣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「财政部：明年适当提高养老金」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「财政部：明年适当提高养老金」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "生活方式爱好者",
-        "diffusion": "年轻白领/学生",
-        "bystander": "关注社会话题的大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：30s生活vlog；衍：小红书图文+UGC征集",
-      "recommended_creator_type": "生活方式KOL 1位 + 城市KOC 3-5位",
-      "publish_window": "T+0 18:00-20:00",
-      "production_cycle": "一天",
-      "budget_level": "中",
-      "estimated_cpm": 35,
-      "estimated_cpe": 1.3,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核",
-        "避免涉及特殊群体或医疗/健康功效承诺"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": {
-        "case": "城市烟火气记录",
-        "roi": 4.0,
-        "note": "生活方式内容小红书互动率高"
-      },
-      "rank": 1
-    },
-    {
-      "topic_name": "会宁震区救援车驶过 孩子停步敬礼",
-      "platform": "头条热榜",
-      "heat_score": 84.5,
-      "relevance_score": 18,
-      "safety_score": 98,
-      "timeliness_score": 93.0,
-      "creativity_score": 90,
-      "ride_score": 75.9,
-      "create_score": 65.7,
-      "priority": "A",
-      "priority_reason": "【生活/社会】品牌相关度较好，适合借势跟进（综合分75.9）",
-      "explode_time": "2026-12-14 08:22",
-      "lifecycle": "上升期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "对生活温度与社会话题的共鸣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「会宁震区救援车驶过 孩子停步敬礼」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「会宁震区救援车驶过 孩子停步敬礼」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "生活方式爱好者",
-        "diffusion": "年轻白领/学生",
-        "bystander": "关注社会话题的大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：30s生活vlog；衍：小红书图文+UGC征集",
-      "recommended_creator_type": "生活方式KOL 1位 + 城市KOC 3-5位",
-      "publish_window": "T+0 18:00-20:00",
-      "production_cycle": "一天",
-      "budget_level": "中",
-      "estimated_cpm": 35,
-      "estimated_cpe": 1.3,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核",
-        "避免涉及特殊群体或医疗/健康功效承诺"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": {
-        "case": "城市烟火气记录",
-        "roi": 4.0,
-        "note": "生活方式内容小红书互动率高"
-      },
-      "rank": 2
-    },
-    {
-      "topic_name": "美方称特朗普没时间与高市早苗会谈",
-      "platform": "头条热榜",
-      "heat_score": 98.7,
-      "relevance_score": 8,
+      "heat_score": 98.5,
+      "relevance_score": 16,
       "safety_score": 95,
-      "timeliness_score": 89.7,
-      "creativity_score": 50,
-      "ride_score": 75.6,
-      "create_score": 53.6,
+      "timeliness_score": 94.7,
+      "creativity_score": 55,
+      "ride_score": 78.4,
+      "create_score": 57.9,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.6）",
-      "explode_time": "2026-12-14 19:22",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分78.4）",
+      "explode_time": "2026-12-16 00:04",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
+      "product_hook": "AR导航",
       "entry_angles": [
-        "热点POV：用第一视角走进「美方称特朗普没时间与高市早苗会谈」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「美方称特朗普没时间与高市早苗会谈」相关的小任务"
+        "城市探索：不掏手机也能抵达「明年稳楼市方向明确」相关地点",
+        "热点POV：用第一视角走进「明年稳楼市方向明确」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「明年稳楼市方向明确」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -157,33 +56,33 @@
         "内容发布前需品牌/合规审核"
       ],
       "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
+        "不低头，也能找到路",
+        "复杂路口，眼镜告诉我往哪走",
+        "城市探索不再迷路"
       ],
       "similar_historical_case": null,
-      "rank": 3
+      "rank": 1
     },
     {
-      "topic_name": "充电宝标准3年3改消费者无所适从",
+      "topic_name": "回顾展望G20贸易投资",
       "platform": "头条热榜",
-      "heat_score": 91.0,
+      "heat_score": 97.0,
       "relevance_score": 15,
       "safety_score": 95,
-      "timeliness_score": 93.8,
+      "timeliness_score": 94.5,
       "creativity_score": 55,
-      "ride_score": 75.4,
-      "create_score": 56.3,
+      "ride_score": 77.6,
+      "create_score": 57.3,
       "priority": "A",
-      "priority_reason": "【财经/商业】品牌相关度较好，适合借势跟进（综合分75.4）",
-      "explode_time": "2026-12-14 13:22",
+      "priority_reason": "【财经/商业】品牌相关度较好，适合借势跟进（综合分77.6）",
+      "explode_time": "2026-12-15 23:04",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "对经济/商业动态的关注与焦虑",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「充电宝标准3年3改消费者无所适从」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「充电宝标准3年3改消费者无所适从」相关的小任务"
+        "热点POV：用第一视角走进「回顾展望G20贸易投资」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「回顾展望G20贸易投资」相关的小任务"
       ],
       "target_audience": {
         "core": "财经/商业人群",
@@ -213,28 +112,28 @@
         "roi": 2.5,
         "note": "财经内容适合早间时段发布"
       },
-      "rank": 4
+      "rank": 2
     },
     {
-      "topic_name": "迈阿密迎来G20峰会时刻",
+      "topic_name": "G20“合照热”",
       "platform": "头条热榜",
-      "heat_score": 97.4,
+      "heat_score": 100.0,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 89.5,
+      "timeliness_score": 94.8,
       "creativity_score": 50,
-      "ride_score": 75.1,
-      "create_score": 53.4,
+      "ride_score": 77.1,
+      "create_score": 54.0,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.1）",
-      "explode_time": "2026-12-14 18:22",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分77.1）",
+      "explode_time": "2026-12-16 01:04",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「迈阿密迎来G20峰会时刻」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「迈阿密迎来G20峰会时刻」相关的小任务"
+        "热点POV：用第一视角走进「G20“合照热”」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「G20“合照热”」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -259,28 +158,125 @@
         "眼镜里的世界原来可以这样"
       ],
       "similar_historical_case": null,
-      "rank": 5
+      "rank": 3
     },
     {
-      "topic_name": "于立军任全国工商联党组书记",
+      "topic_name": "高市早苗求见特朗普为何被拒",
       "platform": "头条热榜",
-      "heat_score": 94.8,
+      "heat_score": 95.6,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.2,
+      "timeliness_score": 94.4,
       "creativity_score": 50,
-      "ride_score": 75.1,
-      "create_score": 53.2,
+      "ride_score": 75.4,
+      "create_score": 53.4,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.1）",
-      "explode_time": "2026-12-14 16:22",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.4）",
+      "explode_time": "2026-12-15 22:04",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「于立军任全国工商联党组书记」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「于立军任全国工商联党组书记」相关的小任务"
+        "热点POV：用第一视角走进「高市早苗求见特朗普为何被拒」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「高市早苗求见特朗普为何被拒」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 4
+    },
+    {
+      "topic_name": "曾毅曾是李玉刚领导",
+      "platform": "头条热榜",
+      "heat_score": 83.7,
+      "relevance_score": 25,
+      "safety_score": 95,
+      "timeliness_score": 93.2,
+      "creativity_score": 70,
+      "ride_score": 75.4,
+      "create_score": 62.5,
+      "priority": "A",
+      "priority_reason": "【职场/办公】品牌相关度较好，适合借势跟进（综合分75.4）",
+      "explode_time": "2026-12-15 14:04",
+      "lifecycle": "上升期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "打工人对效率焦虑与「科技减负」的期待",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「曾毅曾是李玉刚领导」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「曾毅曾是李玉刚领导」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "25-35岁都市白领",
+        "diffusion": "职场新人/中层管理者",
+        "bystander": "对AI工具感兴趣的大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s真人实测短视频；衍：3张图文笔记+1条口播",
+      "recommended_creator_type": "垂类职场KOL 1位 + 生活方式KOC 3-5位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "中",
+      "estimated_cpm": 32,
+      "estimated_cpe": 1.1,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核",
+        "不要涉及具体公司/领导负面"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": {
+        "case": "通勤效率神器",
+        "roi": 6.2,
+        "note": "去年同期类似选题，POV形式ROI达1:6.2"
+      },
+      "rank": 5
+    },
+    {
+      "topic_name": "男子自制空调房放羊一觉睡丢107只羊",
+      "platform": "头条热榜",
+      "heat_score": 92.6,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.1,
+      "creativity_score": 50,
+      "ride_score": 74.3,
+      "create_score": 52.9,
+      "priority": "A",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.3）",
+      "explode_time": "2026-12-15 20:04",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「男子自制空调房放羊一觉睡丢107只羊」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「男子自制空调房放羊一觉睡丢107只羊」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -308,25 +304,25 @@
       "rank": 6
     },
     {
-      "topic_name": "G20峰会两只中国媒体包同框",
+      "topic_name": "男子肝功能正常却查出肝癌晚期",
       "platform": "头条热榜",
-      "heat_score": 96.1,
+      "heat_score": 91.1,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 89.4,
+      "timeliness_score": 94.0,
       "creativity_score": 50,
-      "ride_score": 74.6,
-      "create_score": 53.2,
+      "ride_score": 73.8,
+      "create_score": 52.7,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.6）",
-      "explode_time": "2026-12-14 17:22",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.8）",
+      "explode_time": "2026-12-15 19:04",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「G20峰会两只中国媒体包同框」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「G20峰会两只中国媒体包同框」相关的小任务"
+        "热点POV：用第一视角走进「男子肝功能正常却查出肝癌晚期」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「男子肝功能正常却查出肝癌晚期」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -354,25 +350,25 @@
       "rank": 7
     },
     {
-      "topic_name": "无限畅聊的DeepSeek又回来了吗",
+      "topic_name": "特朗普亲自安排G20晚宴座次",
       "platform": "头条热榜",
-      "heat_score": 92.2,
+      "heat_score": 89.6,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.0,
+      "timeliness_score": 93.8,
       "creativity_score": 50,
-      "ride_score": 74.2,
-      "create_score": 52.8,
+      "ride_score": 73.2,
+      "create_score": 52.4,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.2）",
-      "explode_time": "2026-12-14 14:22",
-      "lifecycle": "峰值期",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.2）",
+      "explode_time": "2026-12-15 18:04",
+      "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「无限畅聊的DeepSeek又回来了吗」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「无限畅聊的DeepSeek又回来了吗」相关的小任务"
+        "热点POV：用第一视角走进「特朗普亲自安排G20晚宴座次」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「特朗普亲自安排G20晚宴座次」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -400,25 +396,25 @@
       "rank": 8
     },
     {
-      "topic_name": "多方救援力量抵达甘肃会宁震中",
+      "topic_name": "“十五五”开局动能向新 结构向优",
       "platform": "头条热榜",
-      "heat_score": 89.7,
+      "heat_score": 88.1,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 93.7,
       "creativity_score": 50,
-      "ride_score": 73.2,
-      "create_score": 52.4,
+      "ride_score": 72.7,
+      "create_score": 52.2,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.2）",
-      "explode_time": "2026-12-14 12:22",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.7）",
+      "explode_time": "2026-12-15 17:04",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「多方救援力量抵达甘肃会宁震中」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「多方救援力量抵达甘肃会宁震中」相关的小任务"
+        "热点POV：用第一视角走进「“十五五”开局动能向新 结构向优」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「“十五五”开局动能向新 结构向优」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -446,25 +442,25 @@
       "rank": 9
     },
     {
-      "topic_name": "铁路畅行积分31日统一清零？不实",
+      "topic_name": "水均益辟谣抛妻弃子、被央视开除",
       "platform": "头条热榜",
-      "heat_score": 87.1,
+      "heat_score": 85.2,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 93.3,
       "creativity_score": 50,
-      "ride_score": 72.2,
-      "create_score": 52.0,
+      "ride_score": 71.6,
+      "create_score": 51.7,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.2）",
-      "explode_time": "2026-12-14 10:22",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分71.6）",
+      "explode_time": "2026-12-15 15:04",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「铁路畅行积分31日统一清零？不实」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「铁路畅行积分31日统一清零？不实」相关的小任务"
+        "热点POV：用第一视角走进「水均益辟谣抛妻弃子、被央视开除」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「水均益辟谣抛妻弃子、被央视开除」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -556,7 +552,7 @@
         "避开特殊群体",
         "城市选择需有代表性"
       ],
-      "id": "2026-12-14-B001",
+      "id": "2026-12-16-B001",
       "heat_score": 68,
       "relevance_score": 82,
       "safety_score": 87,
@@ -627,7 +623,7 @@
         "避免影射具体公司文化",
         "不要强化职场对立情绪"
       ],
-      "id": "2026-12-14-B002",
+      "id": "2026-12-16-B002",
       "heat_score": 71,
       "relevance_score": 84,
       "safety_score": 86,
@@ -700,7 +696,7 @@
         "注意用户隐私与内容审核",
         "避免过度浪漫化陌生人社交风险"
       ],
-      "id": "2026-12-14-B003",
+      "id": "2026-12-16-B003",
       "heat_score": 74,
       "relevance_score": 86,
       "safety_score": 85,
