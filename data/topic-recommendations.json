@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-15T20:04:39Z",
+  "updatedAt": "2026-12-16T12:08:48Z",
   "sources": [
     {
       "name": "头条热榜",
@@ -17,26 +17,25 @@
   ],
   "a_ride_hot_topics": [
     {
-      "topic_name": "明年稳楼市方向明确",
+      "topic_name": "高市离开后墨西哥女总统表情亮了",
       "platform": "头条热榜",
-      "heat_score": 98.5,
-      "relevance_score": 16,
+      "heat_score": 98.3,
+      "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.7,
-      "creativity_score": 55,
-      "ride_score": 78.4,
-      "create_score": 57.9,
+      "creativity_score": 50,
+      "ride_score": 76.4,
+      "create_score": 53.8,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分78.4）",
-      "explode_time": "2026-12-16 00:04",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.4）",
+      "explode_time": "2026-12-16 16:08",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AR导航",
+      "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "城市探索：不掏手机也能抵达「明年稳楼市方向明确」相关地点",
-        "热点POV：用第一视角走进「明年稳楼市方向明确」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「明年稳楼市方向明确」相关的小任务"
+        "热点POV：用第一视角走进「高市离开后墨西哥女总统表情亮了」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「高市离开后墨西哥女总统表情亮了」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -56,33 +55,33 @@
         "内容发布前需品牌/合规审核"
       ],
       "reference_hooks": [
-        "不低头，也能找到路",
-        "复杂路口，眼镜告诉我往哪走",
-        "城市探索不再迷路"
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
       ],
       "similar_historical_case": null,
       "rank": 1
     },
     {
-      "topic_name": "回顾展望G20贸易投资",
+      "topic_name": "A股凭什么走出7连阳",
       "platform": "头条热榜",
-      "heat_score": 97.0,
+      "heat_score": 93.2,
       "relevance_score": 15,
       "safety_score": 95,
-      "timeliness_score": 94.5,
+      "timeliness_score": 94.2,
       "creativity_score": 55,
-      "ride_score": 77.6,
-      "create_score": 57.3,
+      "ride_score": 76.2,
+      "create_score": 56.7,
       "priority": "A",
-      "priority_reason": "【财经/商业】品牌相关度较好，适合借势跟进（综合分77.6）",
-      "explode_time": "2026-12-15 23:04",
+      "priority_reason": "【财经/商业】品牌相关度较好，适合借势跟进（综合分76.2）",
+      "explode_time": "2026-12-16 13:08",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "对经济/商业动态的关注与焦虑",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「回顾展望G20贸易投资」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「回顾展望G20贸易投资」相关的小任务"
+        "热点POV：用第一视角走进「A股凭什么走出7连阳」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「A股凭什么走出7连阳」相关的小任务"
       ],
       "target_audience": {
         "core": "财经/商业人群",
@@ -115,25 +114,25 @@
       "rank": 2
     },
     {
-      "topic_name": "G20“合照热”",
+      "topic_name": "全国用电突破历史 电力供应平稳",
       "platform": "头条热榜",
-      "heat_score": 100.0,
+      "heat_score": 96.6,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.8,
+      "timeliness_score": 94.5,
       "creativity_score": 50,
-      "ride_score": 77.1,
-      "create_score": 54.0,
+      "ride_score": 75.8,
+      "create_score": 53.5,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分77.1）",
-      "explode_time": "2026-12-16 01:04",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.8）",
+      "explode_time": "2026-12-16 15:08",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「G20“合照热”」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「G20“合照热”」相关的小任务"
+        "热点POV：用第一视角走进「全国用电突破历史 电力供应平稳」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「全国用电突破历史 电力供应平稳」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -161,25 +160,25 @@
       "rank": 3
     },
     {
-      "topic_name": "高市早苗求见特朗普为何被拒",
+      "topic_name": "特朗普点名赖清德 “台独”遭暴击",
       "platform": "头条热榜",
-      "heat_score": 95.6,
+      "heat_score": 94.9,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.4,
       "creativity_score": 50,
-      "ride_score": 75.4,
-      "create_score": 53.4,
+      "ride_score": 75.2,
+      "create_score": 53.3,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.4）",
-      "explode_time": "2026-12-15 22:04",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.2）",
+      "explode_time": "2026-12-16 14:08",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「高市早苗求见特朗普为何被拒」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「高市早苗求见特朗普为何被拒」相关的小任务"
+        "热点POV：用第一视角走进「特朗普点名赖清德 “台独”遭暴击」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「特朗普点名赖清德 “台独”遭暴击」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -207,25 +206,25 @@
       "rank": 4
     },
     {
-      "topic_name": "曾毅曾是李玉刚领导",
+      "topic_name": "特朗普：不支持台湾地区领导人的举动",
       "platform": "头条热榜",
-      "heat_score": 83.7,
+      "heat_score": 100.0,
       "relevance_score": 25,
-      "safety_score": 95,
-      "timeliness_score": 93.2,
+      "safety_score": 60,
+      "timeliness_score": 94.8,
       "creativity_score": 70,
-      "ride_score": 75.4,
-      "create_score": 62.5,
+      "ride_score": 74.5,
+      "create_score": 58.0,
       "priority": "A",
-      "priority_reason": "【职场/办公】品牌相关度较好，适合借势跟进（综合分75.4）",
-      "explode_time": "2026-12-15 14:04",
-      "lifecycle": "上升期",
+      "priority_reason": "【职场/办公】品牌相关度较好，适合借势跟进（综合分74.5）",
+      "explode_time": "2026-12-16 17:08",
+      "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "打工人对效率焦虑与「科技减负」的期待",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「曾毅曾是李玉刚领导」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「曾毅曾是李玉刚领导」相关的小任务"
+        "热点POV：用第一视角走进「特朗普：不支持台湾地区领导人的举动」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「特朗普：不支持台湾地区领导人的举动」相关的小任务"
       ],
       "target_audience": {
         "core": "25-35岁都市白领",
@@ -258,25 +257,25 @@
       "rank": 5
     },
     {
-      "topic_name": "男子自制空调房放羊一觉睡丢107只羊",
+      "topic_name": "1岁东北虎破冰下水泡起冷水澡",
       "platform": "头条热榜",
-      "heat_score": 92.6,
+      "heat_score": 91.5,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.1,
       "creativity_score": 50,
-      "ride_score": 74.3,
-      "create_score": 52.9,
+      "ride_score": 73.9,
+      "create_score": 52.7,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.3）",
-      "explode_time": "2026-12-15 20:04",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.9）",
+      "explode_time": "2026-12-16 12:08",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「男子自制空调房放羊一觉睡丢107只羊」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「男子自制空调房放羊一觉睡丢107只羊」相关的小任务"
+        "热点POV：用第一视角走进「1岁东北虎破冰下水泡起冷水澡」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「1岁东北虎破冰下水泡起冷水澡」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -304,71 +303,76 @@
       "rank": 6
     },
     {
-      "topic_name": "男子肝功能正常却查出肝癌晚期",
+      "topic_name": "11月份经济运行总体平稳",
       "platform": "头条热榜",
-      "heat_score": 91.1,
-      "relevance_score": 8,
+      "heat_score": 86.4,
+      "relevance_score": 15,
       "safety_score": 95,
-      "timeliness_score": 94.0,
-      "creativity_score": 50,
-      "ride_score": 73.8,
-      "create_score": 52.7,
+      "timeliness_score": 93.7,
+      "creativity_score": 55,
+      "ride_score": 73.7,
+      "create_score": 55.6,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.8）",
-      "explode_time": "2026-12-15 19:04",
-      "lifecycle": "峰值期",
+      "priority_reason": "【财经/商业】品牌相关度较好，适合借势跟进（综合分73.7）",
+      "explode_time": "2026-12-16 09:08",
+      "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
+      "core_emotion": "对经济/商业动态的关注与焦虑",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「男子肝功能正常却查出肝癌晚期」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「男子肝功能正常却查出肝癌晚期」相关的小任务"
+        "热点POV：用第一视角走进「11月份经济运行总体平稳」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「11月份经济运行总体平稳」相关的小任务"
       ],
       "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
+        "core": "财经/商业人群",
+        "diffusion": "职场白领",
+        "bystander": "关注经济的大众"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
+      "content_format": "主：口播解读；衍：图文早报+数据可视化",
+      "recommended_creator_type": "财经垂类KOL 1位 + 职场KOC 2位",
+      "publish_window": "T+0 08:00-10:00",
       "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
+      "budget_level": "中",
+      "estimated_cpm": 36,
+      "estimated_cpe": 1.6,
       "risks": [
         "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
+        "内容发布前需品牌/合规审核",
+        "避免投资建议或夸大经济影响"
       ],
       "reference_hooks": [
         "这个热点，我用眼镜跟了",
         "换个视角看这件事",
         "眼镜里的世界原来可以这样"
       ],
-      "similar_historical_case": null,
+      "similar_historical_case": {
+        "case": "晨间财经早报",
+        "roi": 2.5,
+        "note": "财经内容适合早间时段发布"
+      },
       "rank": 7
     },
     {
-      "topic_name": "特朗普亲自安排G20晚宴座次",
+      "topic_name": "高市早苗G20记者会避谈无核三原则",
       "platform": "头条热榜",
-      "heat_score": 89.6,
+      "heat_score": 89.8,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.8,
+      "timeliness_score": 94.0,
       "creativity_score": 50,
-      "ride_score": 73.2,
-      "create_score": 52.4,
+      "ride_score": 73.3,
+      "create_score": 52.5,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.2）",
-      "explode_time": "2026-12-15 18:04",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.3）",
+      "explode_time": "2026-12-16 11:08",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「特朗普亲自安排G20晚宴座次」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「特朗普亲自安排G20晚宴座次」相关的小任务"
+        "热点POV：用第一视角走进「高市早苗G20记者会避谈无核三原则」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「高市早苗G20记者会避谈无核三原则」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -396,25 +400,25 @@
       "rank": 8
     },
     {
-      "topic_name": "“十五五”开局动能向新 结构向优",
+      "topic_name": "男子钓上3斤半大黄鱼3000元卖掉",
       "platform": "头条热榜",
       "heat_score": 88.1,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.7,
+      "timeliness_score": 93.8,
       "creativity_score": 50,
       "ride_score": 72.7,
       "create_score": 52.2,
       "priority": "A",
       "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.7）",
-      "explode_time": "2026-12-15 17:04",
+      "explode_time": "2026-12-16 10:08",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「“十五五”开局动能向新 结构向优」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「“十五五”开局动能向新 结构向优」相关的小任务"
+        "热点POV：用第一视角走进「男子钓上3斤半大黄鱼3000元卖掉」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「男子钓上3斤半大黄鱼3000元卖掉」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -442,25 +446,25 @@
       "rank": 9
     },
     {
-      "topic_name": "水均益辟谣抛妻弃子、被央视开除",
+      "topic_name": "高市被提醒想想蘑菇云下曾发生过啥",
       "platform": "头条热榜",
-      "heat_score": 85.2,
+      "heat_score": 84.7,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.3,
+      "timeliness_score": 93.5,
       "creativity_score": 50,
-      "ride_score": 71.6,
+      "ride_score": 71.4,
       "create_score": 51.7,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分71.6）",
-      "explode_time": "2026-12-15 15:04",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分71.4）",
+      "explode_time": "2026-12-16 08:08",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「水均益辟谣抛妻弃子、被央视开除」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「水均益辟谣抛妻弃子、被央视开除」相关的小任务"
+        "热点POV：用第一视角走进「高市被提醒想想蘑菇云下曾发生过啥」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「高市被提醒想想蘑菇云下曾发生过啥」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
