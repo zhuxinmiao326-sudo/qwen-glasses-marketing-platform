@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "updatedAt": "2026-12-21T06:59:12Z",
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T07:22:58Z",
   "sources": [
     {
       "name": "头条热榜",
@@ -17,25 +17,260 @@
   ],
   "a_ride_hot_topics": [
     {
-      "topic_name": "毛宁向世界分享AI复原后的圆明园",
+      "topic_name": "41名员工替公司背贷5000万",
       "platform": "头条热榜",
-      "heat_score": 94.3,
-      "relevance_score": 37,
+      "heat_score": 100.0,
+      "relevance_score": 15,
+      "safety_score": 95,
+      "timeliness_score": 94.8,
+      "creativity_score": 55,
+      "ride_score": 78.7,
+      "create_score": 57.7,
+      "priority": "A",
+      "priority_reason": "【财经/商业】品牌相关度较好，适合借势跟进（综合分78.7）",
+      "explode_time": "2026-12-22 12:22",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "对经济/商业动态的关注与焦虑",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「41名员工替公司背贷5000万」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「41名员工替公司背贷5000万」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "财经/商业人群",
+        "diffusion": "职场白领",
+        "bystander": "关注经济的大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：口播解读；衍：图文早报+数据可视化",
+      "recommended_creator_type": "财经垂类KOL 1位 + 职场KOC 2位",
+      "publish_window": "T+0 08:00-10:00",
+      "production_cycle": "半天",
+      "budget_level": "中",
+      "estimated_cpm": 36,
+      "estimated_cpe": 1.6,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核",
+        "避免投资建议或夸大经济影响"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": {
+        "case": "晨间财经早报",
+        "roi": 2.5,
+        "note": "财经内容适合早间时段发布"
+      },
+      "rank": 1
+    },
+    {
+      "topic_name": "刘国梁见证女儿获2027女子欧巡赛全卡",
+      "platform": "头条热榜",
+      "heat_score": 98.2,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.7,
+      "creativity_score": 50,
+      "ride_score": 76.4,
+      "create_score": 53.8,
+      "priority": "A",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.4）",
+      "explode_time": "2026-12-22 11:22",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「刘国梁见证女儿获2027女子欧巡赛全卡」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「刘国梁见证女儿获2027女子欧巡赛全卡」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 2
+    },
+    {
+      "topic_name": "“三农”向好传暖意",
+      "platform": "头条热榜",
+      "heat_score": 96.4,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.5,
+      "creativity_score": 50,
+      "ride_score": 75.7,
+      "create_score": 53.5,
+      "priority": "A",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.7）",
+      "explode_time": "2026-12-22 10:22",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「“三农”向好传暖意」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「“三农”向好传暖意」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 3
+    },
+    {
+      "topic_name": "冬至四不做五不吃",
+      "platform": "头条热榜",
+      "heat_score": 94.6,
+      "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.4,
-      "creativity_score": 65,
-      "ride_score": 81.5,
-      "create_score": 67.1,
+      "creativity_score": 50,
+      "ride_score": 75.1,
+      "create_score": 53.2,
       "priority": "A",
-      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分81.5）",
-      "explode_time": "2026-12-21 08:59",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.1）",
+      "explode_time": "2026-12-22 09:22",
       "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「冬至四不做五不吃」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「冬至四不做五不吃」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 4
+    },
+    {
+      "topic_name": "台南安倍铜像放山上区 刺客也姓山上",
+      "platform": "头条热榜",
+      "heat_score": 92.8,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.2,
+      "creativity_score": 50,
+      "ride_score": 74.4,
+      "create_score": 52.9,
+      "priority": "A",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.4）",
+      "explode_time": "2026-12-22 08:22",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「台南安倍铜像放山上区 刺客也姓山上」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「台南安倍铜像放山上区 刺客也姓山上」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 5
+    },
+    {
+      "topic_name": "商务部批美涉芯片出口管制相关法案",
+      "platform": "头条热榜",
+      "heat_score": 80.3,
+      "relevance_score": 25,
+      "safety_score": 95,
+      "timeliness_score": 93.2,
+      "creativity_score": 65,
+      "ride_score": 74.0,
+      "create_score": 60.7,
+      "priority": "A",
+      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分74.0）",
+      "explode_time": "2026-12-22 01:22",
+      "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "对新技术的好奇与讨论热情",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「毛宁向世界分享AI复原后的圆明园」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「毛宁向世界分享AI复原后的圆明园」相关的小任务"
+        "热点POV：用第一视角走进「商务部批美涉芯片出口管制相关法案」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「商务部批美涉芯片出口管制相关法案」相关的小任务"
       ],
       "target_audience": {
         "core": "科技 early adopters",
@@ -65,263 +300,28 @@
         "roi": 3.8,
         "note": "技术向内容适合B站/知乎长图文"
       },
-      "rank": 1
-    },
-    {
-      "topic_name": "乌克兰总统已被“内定”了吗",
-      "platform": "头条热榜",
-      "heat_score": 100.0,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 94.8,
-      "creativity_score": 50,
-      "ride_score": 77.1,
-      "create_score": 54.0,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分77.1）",
-      "explode_time": "2026-12-21 11:59",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「乌克兰总统已被“内定”了吗」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「乌克兰总统已被“内定”了吗」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
-      "rank": 2
-    },
-    {
-      "topic_name": "台南竟给安倍晋三立铜像",
-      "platform": "头条热榜",
-      "heat_score": 98.1,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 94.7,
-      "creativity_score": 50,
-      "ride_score": 76.4,
-      "create_score": 53.8,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.4）",
-      "explode_time": "2026-12-21 10:59",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「台南竟给安倍晋三立铜像」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「台南竟给安倍晋三立铜像」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
-      "rank": 3
-    },
-    {
-      "topic_name": "中国大市场 潜力如何变势能",
-      "platform": "头条热榜",
-      "heat_score": 96.2,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 94.5,
-      "creativity_score": 50,
-      "ride_score": 75.7,
-      "create_score": 53.5,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.7）",
-      "explode_time": "2026-12-21 09:59",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「中国大市场 潜力如何变势能」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「中国大市场 潜力如何变势能」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
-      "rank": 4
-    },
-    {
-      "topic_name": "伤膝盖的2种运动很多人天天做",
-      "platform": "头条热榜",
-      "heat_score": 82.9,
-      "relevance_score": 18,
-      "safety_score": 98,
-      "timeliness_score": 93.5,
-      "creativity_score": 85,
-      "ride_score": 75.2,
-      "create_score": 64.3,
-      "priority": "A",
-      "priority_reason": "【健康/运动】品牌相关度较好，适合借势跟进（综合分75.2）",
-      "explode_time": "2026-12-21 02:59",
-      "lifecycle": "上升期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "健身自律与科技辅助的新鲜感",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「伤膝盖的2种运动很多人天天做」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「伤膝盖的2种运动很多人天天做」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "运动爱好者",
-        "diffusion": "健身新手/都市白领",
-        "bystander": "关注健康生活方式的大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15s运动短视频；衍：图文笔记",
-      "recommended_creator_type": "运动垂类KOC 2-3位",
-      "publish_window": "T+1 07:00-09:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 35,
-      "estimated_cpe": 1.2,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核",
-        "避免涉及特殊群体或医疗/健康功效承诺"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": {
-        "case": "跑步POV记录",
-        "roi": 2.8,
-        "note": "运动场景强调安全与数据播报"
-      },
-      "rank": 5
-    },
-    {
-      "topic_name": "加拿大将向乌克兰提供31.5亿美元资金",
-      "platform": "头条热榜",
-      "heat_score": 92.4,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 94.2,
-      "creativity_score": 50,
-      "ride_score": 74.3,
-      "create_score": 52.9,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.3）",
-      "explode_time": "2026-12-21 07:59",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「加拿大将向乌克兰提供31.5亿美元资金」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「加拿大将向乌克兰提供31.5亿美元资金」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
       "rank": 6
     },
     {
-      "topic_name": "新郎新娘伴郎伴娘个个肌肉扎实",
+      "topic_name": "沈腾贾玲合体录制王牌",
       "platform": "头条热榜",
-      "heat_score": 90.5,
+      "heat_score": 91.1,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.1,
       "creativity_score": 50,
-      "ride_score": 73.6,
-      "create_score": 52.6,
+      "ride_score": 73.8,
+      "create_score": 52.7,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.6）",
-      "explode_time": "2026-12-21 06:59",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.8）",
+      "explode_time": "2026-12-22 07:22",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「新郎新娘伴郎伴娘个个肌肉扎实」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「新郎新娘伴郎伴娘个个肌肉扎实」相关的小任务"
+        "热点POV：用第一视角走进「沈腾贾玲合体录制王牌」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「沈腾贾玲合体录制王牌」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -349,71 +349,76 @@
       "rank": 7
     },
     {
-      "topic_name": "花3万多装的楼梯像满地掉头发",
+      "topic_name": "马光远：中国应下决心提高养老金",
       "platform": "头条热榜",
-      "heat_score": 88.6,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 94.0,
-      "creativity_score": 50,
-      "ride_score": 72.9,
-      "create_score": 52.3,
+      "heat_score": 78.5,
+      "relevance_score": 18,
+      "safety_score": 98,
+      "timeliness_score": 93.0,
+      "creativity_score": 90,
+      "ride_score": 73.8,
+      "create_score": 64.8,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.9）",
-      "explode_time": "2026-12-21 05:59",
+      "priority_reason": "【生活/社会】品牌相关度较好，适合借势跟进（综合分73.8）",
+      "explode_time": "2026-12-22 00:22",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
+      "core_emotion": "对生活温度与社会话题的共鸣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「花3万多装的楼梯像满地掉头发」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「花3万多装的楼梯像满地掉头发」相关的小任务"
+        "热点POV：用第一视角走进「马光远：中国应下决心提高养老金」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「马光远：中国应下决心提高养老金」相关的小任务"
       ],
       "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
+        "core": "生活方式爱好者",
+        "diffusion": "年轻白领/学生",
+        "bystander": "关注社会话题的大众"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
+      "content_format": "主：30s生活vlog；衍：小红书图文+UGC征集",
+      "recommended_creator_type": "生活方式KOL 1位 + 城市KOC 3-5位",
+      "publish_window": "T+0 18:00-20:00",
+      "production_cycle": "一天",
+      "budget_level": "中",
+      "estimated_cpm": 35,
+      "estimated_cpe": 1.3,
       "risks": [
         "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
+        "内容发布前需品牌/合规审核",
+        "避免涉及特殊群体或医疗/健康功效承诺"
       ],
       "reference_hooks": [
         "这个热点，我用眼镜跟了",
         "换个视角看这件事",
         "眼镜里的世界原来可以这样"
       ],
-      "similar_historical_case": null,
+      "similar_historical_case": {
+        "case": "城市烟火气记录",
+        "roi": 4.0,
+        "note": "生活方式内容小红书互动率高"
+      },
       "rank": 8
     },
     {
-      "topic_name": "上海清退几万辆网约车？官方回应",
+      "topic_name": "冬至为何要像过年一样庆祝",
       "platform": "头条热榜",
-      "heat_score": 86.7,
+      "heat_score": 89.3,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.8,
+      "timeliness_score": 94.0,
       "creativity_score": 50,
-      "ride_score": 72.2,
-      "create_score": 52.0,
+      "ride_score": 73.2,
+      "create_score": 52.4,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.2）",
-      "explode_time": "2026-12-21 04:59",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.2）",
+      "explode_time": "2026-12-22 06:22",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「上海清退几万辆网约车？官方回应」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「上海清退几万辆网约车？官方回应」相关的小任务"
+        "热点POV：用第一视角走进「冬至为何要像过年一样庆祝」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「冬至为何要像过年一样庆祝」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -441,25 +446,25 @@
       "rank": 9
     },
     {
-      "topic_name": "87版红楼梦宝玉转幕后 宝钗赴海外",
+      "topic_name": "泸州花坛藏尸案二审择期宣判",
       "platform": "头条热榜",
-      "heat_score": 84.8,
+      "heat_score": 87.5,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 93.7,
+      "timeliness_score": 93.8,
       "creativity_score": 50,
-      "ride_score": 71.5,
-      "create_score": 51.7,
+      "ride_score": 72.5,
+      "create_score": 52.1,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分71.5）",
-      "explode_time": "2026-12-21 03:59",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.5）",
+      "explode_time": "2026-12-22 05:22",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「87版红楼梦宝玉转幕后 宝钗赴海外」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「87版红楼梦宝玉转幕后 宝钗赴海外」相关的小任务"
+        "热点POV：用第一视角走进「泸州花坛藏尸案二审择期宣判」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「泸州花坛藏尸案二审择期宣判」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -551,7 +556,7 @@
         "避开特殊群体",
         "城市选择需有代表性"
       ],
-      "id": "2026-12-21-B001",
+      "id": "2026-12-22-B001",
       "heat_score": 68,
       "relevance_score": 82,
       "safety_score": 87,
@@ -622,7 +627,7 @@
         "避免影射具体公司文化",
         "不要强化职场对立情绪"
       ],
-      "id": "2026-12-21-B002",
+      "id": "2026-12-22-B002",
       "heat_score": 71,
       "relevance_score": 84,
       "safety_score": 86,
@@ -695,7 +700,7 @@
         "注意用户隐私与内容审核",
         "避免过度浪漫化陌生人社交风险"
       ],
-      "id": "2026-12-21-B003",
+      "id": "2026-12-22-B003",
       "heat_score": 74,
       "relevance_score": 86,
       "safety_score": 85,
