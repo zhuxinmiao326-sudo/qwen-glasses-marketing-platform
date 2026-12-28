@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "updatedAt": "2026-12-27T06:54:52Z",
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-28T07:51:35Z",
   "sources": [
     {
       "name": "头条热榜",
@@ -9,47 +9,43 @@
     {
       "name": "微博热搜",
       "count": 50
-    },
-    {
-      "name": "百度热搜",
-      "count": 50
     }
   ],
   "a_ride_hot_topics": [
     {
-      "topic_name": "幽门螺杆菌致癌量排第一",
+      "topic_name": "电视剧《美顺与长生》今日播出",
       "platform": "头条热榜",
-      "heat_score": 100.0,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 94.8,
-      "creativity_score": 50,
-      "ride_score": 77.1,
-      "create_score": 54.0,
+      "heat_score": 92.2,
+      "relevance_score": 18,
+      "safety_score": 98,
+      "timeliness_score": 93.5,
+      "creativity_score": 88,
+      "ride_score": 78.6,
+      "create_score": 66.4,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分77.1）",
-      "explode_time": "2026-12-27 11:54",
+      "priority_reason": "【娱乐/影视】品牌相关度较好，适合借势跟进（综合分78.6）",
+      "explode_time": "2026-12-28 03:51",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
+      "core_emotion": "娱乐消遣与社交分享欲望",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「幽门螺杆菌致癌量排第一」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「幽门螺杆菌致癌量排第一」相关的小任务"
+        "热点POV：用第一视角走进「电视剧《美顺与长生》今日播出」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「电视剧《美顺与长生》今日播出」相关的小任务"
       ],
       "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
+        "core": "娱乐内容消费者",
+        "diffusion": "年轻用户",
+        "bystander": "泛娱乐人群"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
+      "content_format": "主：Reaction短视频；衍：二创切片+图文",
+      "recommended_creator_type": "娱乐垂类KOL 1位 + KOC 2-3位",
+      "publish_window": "T+0 20:00-22:00",
       "production_cycle": "半天",
       "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
+      "estimated_cpm": 30,
+      "estimated_cpe": 0.9,
       "risks": [
         "避免过度夸张产品能力",
         "内容发布前需品牌/合规审核"
@@ -59,47 +55,51 @@
         "换个视角看这件事",
         "眼镜里的世界原来可以这样"
       ],
-      "similar_historical_case": null,
+      "similar_historical_case": {
+        "case": "影院实时字幕体验",
+        "roi": 3.2,
+        "note": "娱乐向内容适合短平快Reaction"
+      },
       "rank": 1
     },
     {
-      "topic_name": "全国多地消费市场暖意浓",
+      "topic_name": "老人每月可领数千元生活补助？假的",
       "platform": "头条热榜",
-      "heat_score": 95.0,
-      "relevance_score": 15,
-      "safety_score": 95,
-      "timeliness_score": 94.5,
-      "creativity_score": 55,
-      "ride_score": 76.9,
-      "create_score": 57.0,
+      "heat_score": 90.3,
+      "relevance_score": 18,
+      "safety_score": 98,
+      "timeliness_score": 93.2,
+      "creativity_score": 90,
+      "ride_score": 77.9,
+      "create_score": 66.6,
       "priority": "A",
-      "priority_reason": "【财经/商业】品牌相关度较好，适合借势跟进（综合分76.9）",
-      "explode_time": "2026-12-27 09:54",
+      "priority_reason": "【生活/社会】品牌相关度较好，适合借势跟进（综合分77.9）",
+      "explode_time": "2026-12-28 01:51",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "对经济/商业动态的关注与焦虑",
+      "core_emotion": "对生活温度与社会话题的共鸣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「全国多地消费市场暖意浓」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「全国多地消费市场暖意浓」相关的小任务"
+        "热点POV：用第一视角走进「老人每月可领数千元生活补助？假的」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「老人每月可领数千元生活补助？假的」相关的小任务"
       ],
       "target_audience": {
-        "core": "财经/商业人群",
-        "diffusion": "职场白领",
-        "bystander": "关注经济的大众"
+        "core": "生活方式爱好者",
+        "diffusion": "年轻白领/学生",
+        "bystander": "关注社会话题的大众"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：口播解读；衍：图文早报+数据可视化",
-      "recommended_creator_type": "财经垂类KOL 1位 + 职场KOC 2位",
-      "publish_window": "T+0 08:00-10:00",
-      "production_cycle": "半天",
+      "content_format": "主：30s生活vlog；衍：小红书图文+UGC征集",
+      "recommended_creator_type": "生活方式KOL 1位 + 城市KOC 3-5位",
+      "publish_window": "T+0 18:00-20:00",
+      "production_cycle": "一天",
       "budget_level": "中",
-      "estimated_cpm": 36,
-      "estimated_cpe": 1.6,
+      "estimated_cpm": 35,
+      "estimated_cpe": 1.3,
       "risks": [
         "避免过度夸张产品能力",
         "内容发布前需品牌/合规审核",
-        "避免投资建议或夸大经济影响"
+        "避免涉及特殊群体或医疗/健康功效承诺"
       ],
       "reference_hooks": [
         "这个热点，我用眼镜跟了",
@@ -107,32 +107,32 @@
         "眼镜里的世界原来可以这样"
       ],
       "similar_historical_case": {
-        "case": "晨间财经早报",
-        "roi": 2.5,
-        "note": "财经内容适合早间时段发布"
+        "case": "城市烟火气记录",
+        "roi": 4.0,
+        "note": "生活方式内容小红书互动率高"
       },
       "rank": 2
     },
     {
-      "topic_name": "乌克兰人口较战前减近一半",
+      "topic_name": "特朗普剑指古巴 俄又要置身事外吗",
       "platform": "头条热榜",
-      "heat_score": 97.5,
+      "heat_score": 99.0,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.7,
       "creativity_score": 50,
-      "ride_score": 76.2,
-      "create_score": 53.7,
+      "ride_score": 76.7,
+      "create_score": 53.9,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.2）",
-      "explode_time": "2026-12-27 10:54",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.7）",
+      "explode_time": "2026-12-28 11:51",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「乌克兰人口较战前减近一半」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「乌克兰人口较战前减近一半」相关的小任务"
+        "热点POV：用第一视角走进「特朗普剑指古巴 俄又要置身事外吗」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「特朗普剑指古巴 俄又要置身事外吗」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -160,25 +160,25 @@
       "rank": 3
     },
     {
-      "topic_name": "“李乃文太委婉 有演员还不如AI”",
-      "platform": "百度热搜",
-      "heat_score": 82.7,
-      "relevance_score": 37,
+      "topic_name": "媒体：若芯片恶法落地美将付出代价",
+      "platform": "头条热榜",
+      "heat_score": 88.3,
+      "relevance_score": 25,
       "safety_score": 95,
-      "timeliness_score": 87.5,
+      "timeliness_score": 92.9,
       "creativity_score": 65,
-      "ride_score": 76.1,
-      "create_score": 65.0,
+      "ride_score": 76.7,
+      "create_score": 61.9,
       "priority": "A",
-      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分76.1）",
-      "explode_time": "2026-12-26 19:54",
+      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分76.7）",
+      "explode_time": "2026-12-27 23:51",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "对新技术的好奇与讨论热情",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「“李乃文太委婉 有演员还不如AI”」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「“李乃文太委婉 有演员还不如AI”」相关的小任务"
+        "热点POV：用第一视角走进「媒体：若芯片恶法落地美将付出代价」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「媒体：若芯片恶法落地美将付出代价」相关的小任务"
       ],
       "target_audience": {
         "core": "科技 early adopters",
@@ -211,25 +211,25 @@
       "rank": 4
     },
     {
-      "topic_name": "胖东来足金小羊吊坠卖爆了",
+      "topic_name": "政策“含金量”提升发展获得感",
       "platform": "头条热榜",
-      "heat_score": 90.0,
+      "heat_score": 98.1,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 94.2,
+      "timeliness_score": 94.5,
       "creativity_score": 50,
-      "ride_score": 73.4,
-      "create_score": 52.5,
+      "ride_score": 76.3,
+      "create_score": 53.7,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.4）",
-      "explode_time": "2026-12-27 07:54",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.3）",
+      "explode_time": "2026-12-28 10:51",
       "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「胖东来足金小羊吊坠卖爆了」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「胖东来足金小羊吊坠卖爆了」相关的小任务"
+        "热点POV：用第一视角走进「政策“含金量”提升发展获得感」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「政策“含金量”提升发展获得感」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -257,90 +257,39 @@
       "rank": 5
     },
     {
-      "topic_name": "A股下周迎来红包雨",
-      "platform": "百度热搜",
-      "heat_score": 87.0,
-      "relevance_score": 15,
-      "safety_score": 95,
-      "timeliness_score": 88.8,
-      "creativity_score": 55,
-      "ride_score": 73.0,
-      "create_score": 55.5,
-      "priority": "A",
-      "priority_reason": "【财经/商业】品牌相关度较好，适合借势跟进（综合分73.0）",
-      "explode_time": "2026-12-27 04:54",
-      "lifecycle": "上升期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "对经济/商业动态的关注与焦虑",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「A股下周迎来红包雨」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「A股下周迎来红包雨」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "财经/商业人群",
-        "diffusion": "职场白领",
-        "bystander": "关注经济的大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：口播解读；衍：图文早报+数据可视化",
-      "recommended_creator_type": "财经垂类KOL 1位 + 职场KOC 2位",
-      "publish_window": "T+0 08:00-10:00",
-      "production_cycle": "半天",
-      "budget_level": "中",
-      "estimated_cpm": 36,
-      "estimated_cpe": 1.6,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核",
-        "避免投资建议或夸大经济影响"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": {
-        "case": "晨间财经早报",
-        "roi": 2.5,
-        "note": "财经内容适合早间时段发布"
-      },
-      "rank": 6
-    },
-    {
-      "topic_name": "那英唱了王菲的《主角》",
+      "topic_name": "曝内娱大部分明星都接不到剧本",
       "platform": "头条热榜",
-      "heat_score": 87.5,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 94.0,
-      "creativity_score": 50,
-      "ride_score": 72.5,
-      "create_score": 52.1,
+      "heat_score": 85.4,
+      "relevance_score": 18,
+      "safety_score": 98,
+      "timeliness_score": 92.3,
+      "creativity_score": 88,
+      "ride_score": 76.0,
+      "create_score": 65.3,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.5）",
-      "explode_time": "2026-12-27 05:54",
+      "priority_reason": "【娱乐/影视】品牌相关度较好，适合借势跟进（综合分76.0）",
+      "explode_time": "2026-12-27 19:51",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
+      "core_emotion": "娱乐消遣与社交分享欲望",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「那英唱了王菲的《主角》」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「那英唱了王菲的《主角》」相关的小任务"
+        "热点POV：用第一视角走进「曝内娱大部分明星都接不到剧本」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「曝内娱大部分明星都接不到剧本」相关的小任务"
       ],
       "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
+        "core": "娱乐内容消费者",
+        "diffusion": "年轻用户",
+        "bystander": "泛娱乐人群"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
+      "content_format": "主：Reaction短视频；衍：二创切片+图文",
+      "recommended_creator_type": "娱乐垂类KOL 1位 + KOC 2-3位",
+      "publish_window": "T+0 20:00-22:00",
       "production_cycle": "半天",
       "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
+      "estimated_cpm": 30,
+      "estimated_cpe": 0.9,
       "risks": [
         "避免过度夸张产品能力",
         "内容发布前需品牌/合规审核"
@@ -350,29 +299,33 @@
         "换个视角看这件事",
         "眼镜里的世界原来可以这样"
       ],
-      "similar_historical_case": null,
-      "rank": 7
+      "similar_historical_case": {
+        "case": "影院实时字幕体验",
+        "roi": 3.2,
+        "note": "娱乐向内容适合短平快Reaction"
+      },
+      "rank": 6
     },
     {
-      "topic_name": "教授把未发表研究聊给AI疑似被偷",
-      "platform": "百度热搜",
-      "heat_score": 71.6,
+      "topic_name": "美国想对古巴动武是为挖矿发展AI吗",
+      "platform": "头条热榜",
+      "heat_score": 79.6,
       "relevance_score": 37,
       "safety_score": 95,
-      "timeliness_score": 84.6,
+      "timeliness_score": 91.4,
       "creativity_score": 65,
-      "ride_score": 71.6,
-      "create_score": 63.2,
+      "ride_score": 75.8,
+      "create_score": 64.7,
       "priority": "A",
-      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分71.6）",
-      "explode_time": "2026-12-26 00:54",
-      "lifecycle": "延续期",
+      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分75.8）",
+      "explode_time": "2026-12-27 13:51",
+      "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "对新技术的好奇与讨论热情",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「教授把未发表研究聊给AI疑似被偷」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「教授把未发表研究聊给AI疑似被偷」相关的小任务"
+        "热点POV：用第一视角走进「美国想对古巴动武是为挖矿发展AI吗」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「美国想对古巴动武是为挖矿发展AI吗」相关的小任务"
       ],
       "target_audience": {
         "core": "科技 early adopters",
@@ -402,28 +355,74 @@
         "roi": 3.8,
         "note": "技术向内容适合B站/知乎长图文"
       },
-      "rank": 8
+      "rank": 7
     },
     {
-      "topic_name": "缠斗近200年 美国为何死咬古巴不放",
-      "platform": "百度热搜",
-      "heat_score": 87.5,
+      "topic_name": "海南省长：必须查清谁在通风报信",
+      "platform": "头条热榜",
+      "heat_score": 96.1,
       "relevance_score": 8,
       "safety_score": 95,
-      "timeliness_score": 89.1,
+      "timeliness_score": 94.1,
       "creativity_score": 50,
-      "ride_score": 71.5,
-      "create_score": 51.9,
+      "ride_score": 75.6,
+      "create_score": 53.4,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分71.5）",
-      "explode_time": "2026-12-27 06:54",
-      "lifecycle": "上升期",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.6）",
+      "explode_time": "2026-12-28 07:51",
+      "lifecycle": "峰值期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「缠斗近200年 美国为何死咬古巴不放」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「缠斗近200年 美国为何死咬古巴不放」相关的小任务"
+        "热点POV：用第一视角走进「海南省长：必须查清谁在通风报信」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「海南省长：必须查清谁在通风报信」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 8
+    },
+    {
+      "topic_name": "“再给我留一套”的王局长被免职",
+      "platform": "头条热榜",
+      "heat_score": 95.1,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.0,
+      "creativity_score": 50,
+      "ride_score": 75.2,
+      "create_score": 53.3,
+      "priority": "A",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.2）",
+      "explode_time": "2026-12-28 06:51",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「“再给我留一套”的王局长被免职」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「“再给我留一套”的王局长被免职」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -451,49 +450,54 @@
       "rank": 9
     },
     {
-      "topic_name": "一组数据看2026中国向上的轨迹",
-      "platform": "百度热搜",
-      "heat_score": 86.5,
-      "relevance_score": 8,
+      "topic_name": "特朗普拒签芯片管制法案",
+      "platform": "头条热榜",
+      "heat_score": 83.5,
+      "relevance_score": 25,
       "safety_score": 95,
-      "timeliness_score": 88.7,
-      "creativity_score": 50,
-      "ride_score": 71.1,
-      "create_score": 51.7,
+      "timeliness_score": 92.0,
+      "creativity_score": 65,
+      "ride_score": 74.9,
+      "create_score": 61.1,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分71.1）",
-      "explode_time": "2026-12-27 03:54",
+      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分74.9）",
+      "explode_time": "2026-12-27 17:51",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
+      "core_emotion": "对新技术的好奇与讨论热情",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「一组数据看2026中国向上的轨迹」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「一组数据看2026中国向上的轨迹」相关的小任务"
+        "热点POV：用第一视角走进「特朗普拒签芯片管制法案」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「特朗普拒签芯片管制法案」相关的小任务"
       ],
       "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
+        "core": "科技 early adopters",
+        "diffusion": "AI/互联网从业者",
+        "bystander": "关注科技趋势的大众"
       },
       "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
+      "content_format": "主：知乎长图文/B站深度解读；衍：抖音切片",
+      "recommended_creator_type": "科技垂类KOL 2位 + 知乎答主 1位",
+      "publish_window": "T+1 10:00-12:00",
+      "production_cycle": "一天",
+      "budget_level": "中",
+      "estimated_cpm": 28,
+      "estimated_cpe": 1.5,
       "risks": [
         "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
+        "内容发布前需品牌/合规审核",
+        "技术表述需准确，避免攻击竞品"
       ],
       "reference_hooks": [
         "这个热点，我用眼镜跟了",
         "换个视角看这件事",
         "眼镜里的世界原来可以这样"
       ],
-      "similar_historical_case": null,
+      "similar_historical_case": {
+        "case": "千问发布会解读",
+        "roi": 3.8,
+        "note": "技术向内容适合B站/知乎长图文"
+      },
       "rank": 10
     }
   ],
@@ -561,7 +565,7 @@
         "避开特殊群体",
         "城市选择需有代表性"
       ],
-      "id": "2026-12-27-B001",
+      "id": "2026-12-28-B001",
       "heat_score": 68,
       "relevance_score": 82,
       "safety_score": 87,
@@ -632,7 +636,7 @@
         "避免影射具体公司文化",
         "不要强化职场对立情绪"
       ],
-      "id": "2026-12-27-B002",
+      "id": "2026-12-28-B002",
       "heat_score": 71,
       "relevance_score": 84,
       "safety_score": 86,
@@ -705,7 +709,7 @@
         "注意用户隐私与内容审核",
         "避免过度浪漫化陌生人社交风险"
       ],
-      "id": "2026-12-27-B003",
+      "id": "2026-12-28-B003",
       "heat_score": 74,
       "relevance_score": 86,
       "safety_score": 85,
