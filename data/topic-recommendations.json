@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "updatedAt": "2026-12-29T07:56:37Z",
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T07:42:58Z",
   "sources": [
     {
       "name": "头条热榜",
@@ -17,25 +17,356 @@
   ],
   "a_ride_hot_topics": [
     {
-      "topic_name": "人民日报评李乃文批一些演员不如AI",
+      "topic_name": "数说中国经济新动能",
       "platform": "头条热榜",
-      "heat_score": 93.7,
-      "relevance_score": 37,
+      "heat_score": 96.6,
+      "relevance_score": 15,
+      "safety_score": 95,
+      "timeliness_score": 94.5,
+      "creativity_score": 55,
+      "ride_score": 77.5,
+      "create_score": 57.2,
+      "priority": "A",
+      "priority_reason": "【财经/商业】品牌相关度较好，适合借势跟进（综合分77.5）",
+      "explode_time": "2026-12-30 10:42",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "对经济/商业动态的关注与焦虑",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「数说中国经济新动能」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「数说中国经济新动能」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "财经/商业人群",
+        "diffusion": "职场白领",
+        "bystander": "关注经济的大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：口播解读；衍：图文早报+数据可视化",
+      "recommended_creator_type": "财经垂类KOL 1位 + 职场KOC 2位",
+      "publish_window": "T+0 08:00-10:00",
+      "production_cycle": "半天",
+      "budget_level": "中",
+      "estimated_cpm": 36,
+      "estimated_cpe": 1.6,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核",
+        "避免投资建议或夸大经济影响"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": {
+        "case": "晨间财经早报",
+        "roi": 2.5,
+        "note": "财经内容适合早间时段发布"
+      },
+      "rank": 1
+    },
+    {
+      "topic_name": "人社部明确2027年工资发放要求",
+      "platform": "头条热榜",
+      "heat_score": 100.0,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.8,
+      "creativity_score": 50,
+      "ride_score": 77.1,
+      "create_score": 54.0,
+      "priority": "A",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分77.1）",
+      "explode_time": "2026-12-30 12:42",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「人社部明确2027年工资发放要求」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「人社部明确2027年工资发放要求」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 2
+    },
+    {
+      "topic_name": "多国提醒民众备些现金",
+      "platform": "头条热榜",
+      "heat_score": 98.3,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.7,
+      "creativity_score": 50,
+      "ride_score": 76.4,
+      "create_score": 53.8,
+      "priority": "A",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.4）",
+      "explode_time": "2026-12-30 11:42",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「多国提醒民众备些现金」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「多国提醒民众备些现金」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 3
+    },
+    {
+      "topic_name": "特朗普为何觉得对古巴行动能成功",
+      "platform": "头条热榜",
+      "heat_score": 94.9,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.4,
+      "creativity_score": 50,
+      "ride_score": 75.2,
+      "create_score": 53.3,
+      "priority": "A",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.2）",
+      "explode_time": "2026-12-30 09:42",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「特朗普为何觉得对古巴行动能成功」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「特朗普为何觉得对古巴行动能成功」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 4
+    },
+    {
+      "topic_name": "明星集体卖惨为何公众不买账",
+      "platform": "头条热榜",
+      "heat_score": 81.5,
+      "relevance_score": 18,
+      "safety_score": 98,
+      "timeliness_score": 93.2,
+      "creativity_score": 88,
+      "ride_score": 74.8,
+      "create_score": 64.8,
+      "priority": "A",
+      "priority_reason": "【娱乐/影视】品牌相关度较好，适合借势跟进（综合分74.8）",
+      "explode_time": "2026-12-30 01:42",
+      "lifecycle": "上升期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "娱乐消遣与社交分享欲望",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「明星集体卖惨为何公众不买账」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「明星集体卖惨为何公众不买账」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "娱乐内容消费者",
+        "diffusion": "年轻用户",
+        "bystander": "泛娱乐人群"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：Reaction短视频；衍：二创切片+图文",
+      "recommended_creator_type": "娱乐垂类KOL 1位 + KOC 2-3位",
+      "publish_window": "T+0 20:00-22:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 30,
+      "estimated_cpe": 0.9,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": {
+        "case": "影院实时字幕体验",
+        "roi": 3.2,
+        "note": "娱乐向内容适合短平快Reaction"
+      },
+      "rank": 5
+    },
+    {
+      "topic_name": "华为今年销售收入预计超1万亿",
+      "platform": "头条热榜",
+      "heat_score": 93.3,
+      "relevance_score": 8,
+      "safety_score": 95,
+      "timeliness_score": 94.2,
+      "creativity_score": 50,
+      "ride_score": 74.6,
+      "create_score": 53.0,
+      "priority": "A",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.6）",
+      "explode_time": "2026-12-30 08:42",
+      "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「华为今年销售收入预计超1万亿」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「华为今年销售收入预计超1万亿」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 6
+    },
+    {
+      "topic_name": "詹姆斯刷新最年长三双纪录",
+      "platform": "头条热榜",
+      "heat_score": 91.6,
+      "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.1,
-      "creativity_score": 65,
-      "ride_score": 81.3,
-      "create_score": 67.0,
+      "creativity_score": 50,
+      "ride_score": 74.0,
+      "create_score": 52.7,
       "priority": "A",
-      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分81.3）",
-      "explode_time": "2026-12-29 07:56",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.0）",
+      "explode_time": "2026-12-30 07:42",
       "lifecycle": "峰值期",
+      "remaining_window": "预计持续1-3天",
+      "core_emotion": "用户对该话题的讨论兴趣",
+      "product_hook": "AI眼镜多模态能力",
+      "entry_angles": [
+        "热点POV：用第一视角走进「詹姆斯刷新最年长三双纪录」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「詹姆斯刷新最年长三双纪录」相关的小任务"
+      ],
+      "target_audience": {
+        "core": "科技爱好者",
+        "diffusion": "都市白领",
+        "bystander": "大众"
+      },
+      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
+      "content_format": "主：15-30s短视频；衍：图文笔记",
+      "recommended_creator_type": "生活方式KOC 2-3位",
+      "publish_window": "T+0 12:00-14:00",
+      "production_cycle": "半天",
+      "budget_level": "低",
+      "estimated_cpm": 40,
+      "estimated_cpe": 1.8,
+      "risks": [
+        "避免过度夸张产品能力",
+        "内容发布前需品牌/合规审核"
+      ],
+      "reference_hooks": [
+        "这个热点，我用眼镜跟了",
+        "换个视角看这件事",
+        "眼镜里的世界原来可以这样"
+      ],
+      "similar_historical_case": null,
+      "rank": 7
+    },
+    {
+      "topic_name": "华为：全球AI关键供应资源争夺白热化",
+      "platform": "头条热榜",
+      "heat_score": 73.1,
+      "relevance_score": 37,
+      "safety_score": 95,
+      "timeliness_score": 92.5,
+      "creativity_score": 65,
+      "ride_score": 73.7,
+      "create_score": 63.8,
+      "priority": "A",
+      "priority_reason": "【科技/AI】品牌相关度较好，适合借势跟进（综合分73.7）",
+      "explode_time": "2026-12-29 20:42",
+      "lifecycle": "延续期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "对新技术的好奇与讨论热情",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「人民日报评李乃文批一些演员不如AI」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「人民日报评李乃文批一些演员不如AI」相关的小任务"
+        "热点POV：用第一视角走进「华为：全球AI关键供应资源争夺白热化」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「华为：全球AI关键供应资源争夺白热化」相关的小任务"
       ],
       "target_audience": {
         "core": "科技 early adopters",
@@ -65,212 +396,28 @@
         "roi": 3.8,
         "note": "技术向内容适合B站/知乎长图文"
       },
-      "rank": 1
+      "rank": 8
     },
     {
-      "topic_name": "北面3398元露肚脐羽绒服遭吐槽",
+      "topic_name": "美国与古巴代表安理会上激烈交锋",
       "platform": "头条热榜",
-      "heat_score": 100.0,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 89.8,
-      "creativity_score": 50,
-      "ride_score": 76.1,
-      "create_score": 53.8,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分76.1）",
-      "explode_time": "2026-12-29 12:56",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「北面3398元露肚脐羽绒服遭吐槽」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「北面3398元露肚脐羽绒服遭吐槽」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
-      "rank": 2
-    },
-    {
-      "topic_name": "马克龙谴责美空袭古巴遭特朗普嘲讽",
-      "platform": "头条热榜",
-      "heat_score": 98.7,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 89.7,
-      "creativity_score": 50,
-      "ride_score": 75.6,
-      "create_score": 53.6,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.6）",
-      "explode_time": "2026-12-29 11:56",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「马克龙谴责美空袭古巴遭特朗普嘲讽」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「马克龙谴责美空袭古巴遭特朗普嘲讽」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
-      "rank": 3
-    },
-    {
-      "topic_name": "这一年那些令人感动的“重逢”",
-      "platform": "头条热榜",
-      "heat_score": 97.5,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 89.5,
-      "creativity_score": 50,
-      "ride_score": 75.1,
-      "create_score": 53.4,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分75.1）",
-      "explode_time": "2026-12-29 10:56",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「这一年那些令人感动的“重逢”」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「这一年那些令人感动的“重逢”」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
-      "rank": 4
-    },
-    {
-      "topic_name": "2027年元旦将冷冷冷冷开场",
-      "platform": "头条热榜",
-      "heat_score": 96.2,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 89.4,
-      "creativity_score": 50,
-      "ride_score": 74.7,
-      "create_score": 53.2,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.7）",
-      "explode_time": "2026-12-29 09:56",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「2027年元旦将冷冷冷冷开场」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「2027年元旦将冷冷冷冷开场」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
-      "rank": 5
-    },
-    {
-      "topic_name": "10万股民深陷美邦服饰",
-      "platform": "头条热榜",
-      "heat_score": 92.5,
+      "heat_score": 89.9,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 94.0,
       "creativity_score": 50,
-      "ride_score": 74.3,
-      "create_score": 52.9,
+      "ride_score": 73.4,
+      "create_score": 52.5,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.3）",
-      "explode_time": "2026-12-29 06:56",
-      "lifecycle": "峰值期",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.4）",
+      "explode_time": "2026-12-30 06:42",
+      "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「10万股民深陷美邦服饰」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「10万股民深陷美邦服饰」相关的小任务"
+        "热点POV：用第一视角走进「美国与古巴代表安理会上激烈交锋」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「美国与古巴代表安理会上激烈交锋」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -295,170 +442,28 @@
         "眼镜里的世界原来可以这样"
       ],
       "similar_historical_case": null,
-      "rank": 6
+      "rank": 9
     },
     {
-      "topic_name": "古巴局势走到哪一步了",
+      "topic_name": "英雄城南昌今年除夕为中国“守岁”",
       "platform": "头条热榜",
-      "heat_score": 95.0,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 89.2,
-      "creativity_score": 50,
-      "ride_score": 74.2,
-      "create_score": 53.0,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分74.2）",
-      "explode_time": "2026-12-29 08:56",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「古巴局势走到哪一步了」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「古巴局势走到哪一步了」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
-      "rank": 7
-    },
-    {
-      "topic_name": "鸠山由纪夫为何称高市是美国附庸",
-      "platform": "头条热榜",
-      "heat_score": 91.2,
+      "heat_score": 88.2,
       "relevance_score": 8,
       "safety_score": 95,
       "timeliness_score": 93.8,
       "creativity_score": 50,
-      "ride_score": 73.8,
-      "create_score": 52.7,
+      "ride_score": 72.7,
+      "create_score": 52.2,
       "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.8）",
-      "explode_time": "2026-12-29 05:56",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
-      "core_emotion": "用户对该话题的讨论兴趣",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「鸠山由纪夫为何称高市是美国附庸」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「鸠山由纪夫为何称高市是美国附庸」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "科技爱好者",
-        "diffusion": "都市白领",
-        "bystander": "大众"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：15-30s短视频；衍：图文笔记",
-      "recommended_creator_type": "生活方式KOC 2-3位",
-      "publish_window": "T+0 12:00-14:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 40,
-      "estimated_cpe": 1.8,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": null,
-      "rank": 8
-    },
-    {
-      "topic_name": "温碧霞与老公儿子现身刘德华演唱会",
-      "platform": "头条热榜",
-      "heat_score": 78.7,
-      "relevance_score": 18,
-      "safety_score": 98,
-      "timeliness_score": 92.3,
-      "creativity_score": 88,
-      "ride_score": 73.6,
-      "create_score": 64.3,
-      "priority": "A",
-      "priority_reason": "【娱乐/影视】品牌相关度较好，适合借势跟进（综合分73.6）",
-      "explode_time": "2026-12-28 19:56",
+      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分72.7）",
+      "explode_time": "2026-12-30 05:42",
       "lifecycle": "上升期",
       "remaining_window": "预计持续1-3天",
-      "core_emotion": "娱乐消遣与社交分享欲望",
-      "product_hook": "AI眼镜多模态能力",
-      "entry_angles": [
-        "热点POV：用第一视角走进「温碧霞与老公儿子现身刘德华演唱会」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「温碧霞与老公儿子现身刘德华演唱会」相关的小任务"
-      ],
-      "target_audience": {
-        "core": "娱乐内容消费者",
-        "diffusion": "年轻用户",
-        "bystander": "泛娱乐人群"
-      },
-      "trigger_scene": "刷到该热点或身处相关场景时，想快速了解/记录/互动",
-      "content_format": "主：Reaction短视频；衍：二创切片+图文",
-      "recommended_creator_type": "娱乐垂类KOL 1位 + KOC 2-3位",
-      "publish_window": "T+0 20:00-22:00",
-      "production_cycle": "半天",
-      "budget_level": "低",
-      "estimated_cpm": 30,
-      "estimated_cpe": 0.9,
-      "risks": [
-        "避免过度夸张产品能力",
-        "内容发布前需品牌/合规审核"
-      ],
-      "reference_hooks": [
-        "这个热点，我用眼镜跟了",
-        "换个视角看这件事",
-        "眼镜里的世界原来可以这样"
-      ],
-      "similar_historical_case": {
-        "case": "影院实时字幕体验",
-        "roi": 3.2,
-        "note": "娱乐向内容适合短平快Reaction"
-      },
-      "rank": 9
-    },
-    {
-      "topic_name": "双腿出现这4个症状可能是心梗找上门",
-      "platform": "头条热榜",
-      "heat_score": 90.0,
-      "relevance_score": 8,
-      "safety_score": 95,
-      "timeliness_score": 93.7,
-      "creativity_score": 50,
-      "ride_score": 73.3,
-      "create_score": 52.5,
-      "priority": "A",
-      "priority_reason": "【其他】品牌相关度较好，适合借势跟进（综合分73.3）",
-      "explode_time": "2026-12-29 04:56",
-      "lifecycle": "峰值期",
-      "remaining_window": "预计持续1-3天",
       "core_emotion": "用户对该话题的讨论兴趣",
       "product_hook": "AI眼镜多模态能力",
       "entry_angles": [
-        "热点POV：用第一视角走进「双腿出现这4个症状可能是心梗找上门」的真实场景",
-        "轻互动：邀请用户用眼镜完成与「双腿出现这4个症状可能是心梗找上门」相关的小任务"
+        "热点POV：用第一视角走进「英雄城南昌今年除夕为中国“守岁”」的真实场景",
+        "轻互动：邀请用户用眼镜完成与「英雄城南昌今年除夕为中国“守岁”」相关的小任务"
       ],
       "target_audience": {
         "core": "科技爱好者",
@@ -550,7 +555,7 @@
         "避开特殊群体",
         "城市选择需有代表性"
       ],
-      "id": "2026-12-29-B001",
+      "id": "2026-12-30-B001",
       "heat_score": 68,
       "relevance_score": 82,
       "safety_score": 87,
@@ -621,7 +626,7 @@
         "避免影射具体公司文化",
         "不要强化职场对立情绪"
       ],
-      "id": "2026-12-29-B002",
+      "id": "2026-12-30-B002",
       "heat_score": 71,
       "relevance_score": 84,
       "safety_score": 86,
@@ -694,7 +699,7 @@
         "注意用户隐私与内容审核",
         "避免过度浪漫化陌生人社交风险"
       ],
-      "id": "2026-12-29-B003",
+      "id": "2026-12-30-B003",
       "heat_score": 74,
       "relevance_score": 86,
       "safety_score": 85,
